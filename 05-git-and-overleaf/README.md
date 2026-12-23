@@ -27,7 +27,7 @@ To run `replace_me.do`, replace the `X` in `cd "X"` with the full path to the `p
 
 ## Connect Overleaf to GitHub
 
-My [step-by-step guide with screenshots](https://github.com/gxstorer/project_template/blob/main/project_template/Instructions/Tutorial.pdf) covers the whole process.
+My [step-by-step guide with screenshots](connect-overleaf-to-github.md) covers the whole process.
 
 Syncing with GitHub requires a paid Overleaf plan. Without one, you can still upload the new tables and figures to Overleaf yourself.
 
