@@ -1,0 +1,39 @@
+# Mac and Windows system files
+.DS_Store
+Thumbs.db
+
+# Temporary files from Stata, Office, and R
+*.stswp
+~$*
+*.smcl
+*.log
+.Rhistory
+.RData
+
+# Temporary files from LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+
+# Data files are ignored by default so that private data is not uploaded by accident.
+# To share one that is safe, add a line below that starts with "!" and its path.
+*.dta
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.rds
+!02-clean-data/stata/auto_practice.dta
+!02-clean-data/stata/practice_dataset.csv
+!02-clean-data/stata/practice_dataset.dta

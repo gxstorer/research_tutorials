@@ -1,0 +1,34 @@
+# Research Tutorials
+
+Tutorials and working examples for anyone learning how to do academic research, from undergrads who want to write a better paper to academics who want better data habits.
+
+I did my undergrad research in Excel and Word, and I wrote my master's thesis in Word. I didn't know that Stata, R, or LaTeX could have saved me from fixing numbers and formatting by hand. This is what I wish someone had shown me at the start.
+
+## Where to start
+
+The folders follow the order of a research project, so you don't need to know any of the software names yet. If you're new, start at 01. If you already have a project, go to the step that is giving you trouble.
+
+| Step | What you'll learn | Tools |
+|---|---|---|
+| [01 Organize a project](01-organize-a-project/) | How to set up folders so you never lose track of a file | None |
+| [02 Clean data](02-clean-data/) | How to find and fix mistakes in a dataset, with a record of every change | Stata |
+| [03 Tables and figures](03-tables-and-figures/) | How to make tables that update when your data changes | Stata, LaTeX |
+| [04 Write in LaTeX](04-write-in-latex/) | How to write a paper without fighting the formatting | LaTeX |
+| [05 Git and Overleaf](05-git-and-overleaf/) | How to connect your code to your paper and work with coauthors | GitHub, Overleaf |
+| [06 Manage citations](06-manage-citations/) | How to build a bibliography automatically | LaTeX, BibTeX |
+
+For the short version of how these steps fit together, read [Start a research project](https://grantxstorer.com/start-research/) on my website.
+
+## Download the examples
+
+Click the green **Code** button at the top of this page, then **Download ZIP**. You don't need a GitHub account.
+
+## Start your own project
+
+When you're ready to start your own paper, use my [project template](https://github.com/gxstorer/project_template). It is a blank project with the folders and do-files already set up.
+
+## Still to come
+
+- R versions of the Stata examples
+- Moving from Excel to scripts
+- Using Zotero to collect citations
