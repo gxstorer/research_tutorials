@@ -8,9 +8,11 @@ The dataset is a made-up list of 100 people, with their age, city, salary, and e
 
 - **The files.** On the [main page](https://github.com/gxstorer/research_tutorials), click the green **Code** button, and then **Download ZIP**. Unzip it, and open the `00-start-here` folder.
 - **Excel**, or any other spreadsheet program.
-- **Stata**, for part 3. Stata is a program for working with data, and it's common in economics. It isn't free, but many universities have it on campus computers or offer it to students, so ask your library or IT department first. There is also [student pricing](https://www.stata.com/order/new/edu/profplus/student-pricing/).
+- **Stata or R**, for part 3. Both are programs for working with data, and you only need one of them:
+  - **Stata** is common in economics. It isn't free, but many universities have it on campus computers or offer it to students, so ask your library or IT department first. There is also [student pricing](https://www.stata.com/order/new/edu/profplus/student-pricing/).
+  - **R** is free, and it's used in many different fields.
 
-If you don't have Stata, you can still do part 1 and read the rest. R is a free program that does the same things, and I plan to add R versions of these tutorials.
+If you aren't sure which one to use, ask what your professor or coauthors use. If you don't have anyone to ask, start with R, since it's free. The R versions cover this page and step 02 so far. Step 03 is only in Stata.
 
 ## Part 1: Find the mistakes in Excel
 
@@ -38,20 +40,22 @@ For 100 rows, you could. You would type over the two salaries, delete the four e
 
 A script is a list of instructions that the computer follows in order. It fixes all three problems, because the instructions are the record, and you can run them again whenever you want.
 
-You already know most of the ideas. These are the same steps in both programs:
+You already know most of the ideas. These are the same steps in all three programs:
 
-| In Excel | In Stata |
-|---|---|
-| Open a file | `import delimited "practice_dataset.csv", clear` |
-| Scroll through the sheet | `browse` |
-| Look at the average, smallest, and largest | `summarize salary` |
-| Sort largest to smallest | `gsort -salary` |
-| Filter to only show Miami | `browse if city == "Miami"` |
-| Remove Duplicates | `duplicates drop` |
-| Type a new number in a cell | `replace salary = 48000 if id == 23` |
-| Save As | `export delimited "practice_clean.csv", replace` |
+| In Excel | In Stata | In R |
+|---|---|---|
+| Open a file | `import delimited "practice_dataset.csv", clear` | `people <- read_csv("practice_dataset.csv")` |
+| Scroll through the sheet | `browse` | `View(people)` |
+| Look at the average, smallest, and largest | `summarize salary` | `summary(people$salary)` |
+| Sort largest to smallest | `gsort -salary` | `arrange(people, desc(salary))` |
+| Filter to only show Miami | `browse if city == "Miami"` | `filter(people, City == "Miami")` |
+| Remove Duplicates | `duplicates drop` | `distinct(people)` |
+| Type a new number in a cell | `replace salary = 48000 if id == 23` | `mutate(people, salary = if_else(id == 23, 48000, salary))` |
+| Save As | `export delimited "practice_clean.csv", replace` | `write_csv(people, "practice_clean.csv")` |
 
-## Part 3: Your first do-file
+## Part 3: Your first script
+
+**If you're using R, go to [Your first R script](start-here-in-r.md).** The rest of this part is for Stata.
 
 A script in Stata is called a **do-file**. I already wrote this one, so you only need to change one line.
 
