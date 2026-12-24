@@ -32,3 +32,14 @@ When you're ready to start your own paper, use my [project template](https://git
 - R versions of the Stata examples
 - Moving from Excel to scripts
 - Using Zotero to collect citations
+
+## License
+
+You can use, change, and share anything here, including for teaching, as long as you credit me.
+
+- **Code** (the Stata `.do` files and LaTeX `.tex` files) is under the [MIT License](LICENSE).
+- **Everything else I made** (the guides, README files, and screenshots) is under [CC BY 4.0](LICENSE-CC-BY-4.0).
+
+To credit the guides, you can write: "Research Tutorials by Grant X. Storer, licensed under CC BY 4.0", with a link to this page.
+
+The car dataset comes with Stata, and the programs shown in the screenshots belong to their owners, so my licenses don't cover those.
