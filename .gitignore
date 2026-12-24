@@ -35,7 +35,7 @@ Thumbs.db
 *.sav
 *.rds
 !02-clean-data/stata/auto_practice.dta
-!02-clean-data/stata/practice_dataset.csv
+!00-start-here/practice_dataset.csv
 !02-clean-data/stata/practice_dataset.dta
 !examples-from-my-research/household-survey/participant_survey.xlsx
 !examples-from-my-research/experiment-prototype/experiment_prototype.xlsx

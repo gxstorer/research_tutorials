@@ -1,9 +1,6 @@
 clear
 
-**ssc install schemepack
-**ssc install estout
-
-	set scheme cblind1
+	capture set scheme cblind1													// (Optional) Colorblind-friendly graph colors. To use them, first run: ssc install schemepack
 
 
 ********************************************************************************
@@ -32,7 +29,7 @@ clear
 ** Destring and Tostring variables.
 
 	tostring 	mpg, 		replace												
-	destring 	mpg, 		replace force 
+	destring 	mpg, 		replace 
 
 ********************************************************************************
 ****                                                                        ****
@@ -73,3 +70,18 @@ clear
 	duplicates list 															// If left unspecified, will look through all variables for any duplicates.
 	duplicates list price 														// This will look specifically at the price variable.
 	duplicates drop														// Drops observations that are exact copies across all variables. (To drop by one variable instead: duplicates drop price, force)
+
+
+********************************************************************************
+****                                                                        ****
+****                              Fix and Save                              ****
+****                                                                        ****
+********************************************************************************
+
+** Examples to change for your own data. Remove the "//" at the start of a line to use it.
+
+//	replace price = 14500 if make == "Cad. Eldorado"							// Correct a value that you checked against the source.
+//	replace price = . if make == "Audi Fox"										// If you can't check it, make it missing.
+//	replace rep78 = "" if rep78 == "NA"											// Turn "NA" into a missing value that Stata can see. Only for text variables.
+//	isid make																	// Check that nothing is listed twice.
+//	save "my_data_clean.dta", replace											// Save under a new name, so the original never changes.

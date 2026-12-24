@@ -6,10 +6,11 @@ I did my undergrad research in Excel and Word, and I wrote my master's thesis in
 
 ## Where to start
 
-The folders follow the order of a research project, so you don't need to know any of the software names yet. If you're new, start at 01. If you already have a project, go to the step that is giving you trouble.
+The folders follow the order of a research project, so you don't need to know any of the software names yet. If you've only used Excel, start at 00. If you already have a project, go to the step that is giving you trouble.
 
 | Step | What you'll learn | Tools |
 |---|---|---|
+| [00 Start here](00-start-here/) | How to go from fixing a spreadsheet by hand to running your first script | Excel, Stata |
 | [01 Organize a project](01-organize-a-project/) | How to set up folders so you never lose track of a file | None |
 | [02 Clean data](02-clean-data/) | How to find and fix mistakes in a dataset, with a record of every change | Stata |
 | [03 Tables and figures](03-tables-and-figures/) | How to make tables that update when your data changes | Stata, LaTeX |
@@ -34,7 +35,6 @@ When you're ready to start your own paper, use my [project template](https://git
 ## Still to come
 
 - R versions of the Stata examples
-- Moving from Excel to scripts
 - Using Zotero to collect citations
 
 ## License
