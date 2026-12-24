@@ -37,5 +37,8 @@ Thumbs.db
 !02-clean-data/stata/auto_practice.dta
 !00-start-here/practice_dataset.csv
 !02-clean-data/stata/practice_dataset.dta
+!02-clean-data/refresher/data/original_data/expense_claims_dirty.csv
+!02-clean-data/refresher/data/answer_key/expense_claims_clean.csv
+!02-clean-data/refresher/data/crosswalks/vendor_crosswalk.csv
 !examples-from-my-research/household-survey/participant_survey.xlsx
 !examples-from-my-research/experiment-prototype/experiment_prototype.xlsx

@@ -4,7 +4,7 @@ Almost every dataset has mistakes in it: typos, duplicates, missing values, or n
 
 ## Files
 
-Everything is in the [`stata`](stata/) folder.
+Everything for this step is in the [`stata`](stata/) folder. If you already know Stata but haven't used it in a while, go to the [data cleaning refresher](refresher/) instead.
 
 | File | What it is |
 |---|---|
@@ -46,5 +46,9 @@ The commands change with every dataset, but the steps are usually the same:
 - One person's age doesn't match their birthdate.
 
 Write your own do-file that finds each one and fixes what can be fixed. Then compare it with `practice_answer_key.do`.
+
+## When you want a harder one
+
+The [data cleaning refresher](refresher/) uses a much messier dataset, and covers nearly every cleaning command I use in my own research.
 
 **Next:** [03 Tables and figures](../03-tables-and-figures/)

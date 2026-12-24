@@ -1,0 +1,601 @@
+claim_id,employee_id,first_name,last_name,department,office_city,state,zip,expense_date,date_submitted,date_approved,category,vendor,amount,payment_method,approved,approver,notes
+CLM-10001,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2025-01-09,2025-01-12,2025-01-16,Software,Microsoft,1076.76,Corporate Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10002,E0060,Bianca,Rodriguez,Information Technology,Austin,TX,78701,2025-01-05,2025-01-15,2025-01-29,Client Entertainment,Ruth's Chris Steak House,310.77,Cash,1,Sandeep Krishnan,Q-end close travel
+CLM-10003,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2025-01-05,2025-01-15,2025-01-20,Airfare,United Airlines,906.69,Corporate Card,1,Tamika Robinson,"Team lunch, 6 attendees"
+CLM-10004,E0017,Daniel,Hall,Sales,Boston,MA,02108,2025-01-03,2025-01-18,2025-01-21,Training,Coursera,356.61,Corporate Card,1,Tamika Robinson,Receipt attached
+CLM-10005,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-01-15,2025-01-19,,Training,Udemy,802.78,Corporate Card,0,,
+CLM-10006,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2025-01-13,2025-01-19,2025-01-30,Software,Atlassian,1089.67,,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10007,E0042,Kathryn,Farouk,Marketing,Denver,CO,80202,2025-01-07,2025-01-20,2025-01-24,Ground Transportation,Hertz,51.47,Personal Card,1,Gabriela Montoya,Receipt attached
+CLM-10008,E0044,Alison,St. James,Finance,Newark,NJ,07102,2025-01-08,2025-01-21,2025-02-05,Ground Transportation,Uber,38.37,Corporate Card,1,Eleanor Whitfield,Receipt attached See also prior claim
+CLM-10009,E0005,Michael,Walker,Sales,Boston,MA,02108,2025-01-09,,2025-01-28,Training,Udemy,,Corporate Card,1,Tamika Robinson,
+CLM-10010,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2025-01-12,2025-01-24,,Lodging,Marriott,789.79,Personal Card,0,,
+CLM-10011,E0053,Luis,Stewart,Sales,Austin,TX,78701,2025-01-16,2025-01-24,2025-02-03,Meals,The Cheesecake Factory,10.87,Corporate Card,1,Tamika Robinson,Taxi to/from airport
+CLM-10012,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2025-01-08,2025-01-25,2025-02-02,Meals,Panera Bread,48.08,Corporate Card,1,Sandeep Krishnan,
+CLM-10013,E0056,Chloe,Volkov,Sales,Newark,NJ,07102,2025-01-10,2025-01-25,,Client Entertainment,Ticketmaster,423.04,Corporate Card,0,,"Conference registration, includes workshop"
+CLM-10014,E0016,Karen,Andersen,Sales,Austin,TX,78701,2025-01-21,2025-01-26,2025-01-31,Airfare,Alaska Airlines,724.92,Personal Card,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10015,E0006,Patricia,Dubois,Marketing,Portland,OR,97204,2025-01-24,2025-01-26,,Lodging,Holiday Inn Express,1258.41,Corporate Card,0,,Client visit
+CLM-10016,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-01-13,2025-01-27,2025-01-29,Training,Coursera,843.02,Cash,1,Eleanor Whitfield,Receipt attached
+CLM-10017,E0009,William,Jones,Marketing,Newark,NJ,07102,2025-01-21,2025-01-27,2025-02-09,Ground Transportation,Lyft,192.87,Personal Card,1,Gabriela Montoya,Per diem exceeded - manager OK'd
+CLM-10018,E0018,Nancy,Stuart,Finance,Denver,CO,80202,2025-01-16,2025-01-29,2025-02-13,Client Entertainment,Ruth's Chris Steak House,793.85,Personal Card,1,Eleanor Whitfield,Receipt missing
+CLM-10019,E0036,Fatima,McDonald,Sales,Seattle,WA,98104,2025-01-11,2025-01-30,2025-02-12,Ground Transportation,Hertz,314.00,Cash,1,Tamika Robinson,See email from 3/14
+CLM-10020,E0009,William,Jones,Marketing,Newark,NJ,07102,2025-01-16,2025-01-31,2025-02-09,Software,Adobe,886.84,ACH Reimbursement,1,Gabriela Montoya,
+CLM-10021,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2025-01-31,2025-02-01,,Airfare,United Airlines,940.27,Corporate Card,0,,Receipt missing
+CLM-10022,E0018,Nancy,Stuart,Finance,Denver,CO,80202,2025-01-21,,2025-02-18,Training,Becker Professional Education,415.83,Corporate Card,1,Eleanor Whitfield,Q-end close travel
+CLM-10023,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2025-02-03,2025-02-06,2025-02-12,Office Supplies,,123.41,Corporate Card,1,Eleanor Whitfield,Per diem exceeded - manager OK'd
+CLM-10024,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2025-01-31,2025-02-08,2025-02-14,Lodging,Hilton,244.47,Corporate Card,1,Walter Brzezinski,
+CLM-10025,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2025-02-04,2025-02-08,2025-02-12,Software,Zoom,101.38,Corporate Card,1,Marcus Oyelaran,Receipt attached
+CLM-10026,E0001,James,Petrov,Marketing,Portland,OR,97204,2025-01-19,2025-02-08,2025-02-20,Office Supplies,,93.26,Personal Card,1,Gabriela Montoya,Resubmitted
+CLM-10027,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2025-01-25,2025-02-11,,Office Supplies,Costco,297.27,Corporate Card,0,,Per diem exceeded - manager OK'd
+CLM-10028,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,,2025-02-14,2025-02-16,Airfare,Delta Air Lines,259.90,Personal Card,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10029,E0006,Patricia,Dubois,Marketing,Portland,OR,97204,2025-02-07,2025-02-14,,Software,,874.19,Personal Card,0,,
+CLM-10030,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2025-02-02,2025-02-14,2025-02-21,Airfare,United Airlines,657.69,Corporate Card,1,Marcus Oyelaran,Resubmitted
+CLM-10031,E0014,Jessica,Nielsen,Finance,Portland,OR,97204,2025-01-29,2025-02-16,2025-03-01,Airfare,Southwest Airlines,,Corporate Card,1,Eleanor Whitfield,
+CLM-10032,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2025-02-10,2025-02-17,2025-02-27,Client Entertainment,,274.10,Corporate Card,1,Eleanor Whitfield,Taxi to/from airport
+CLM-10033,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2025-01-29,2025-02-17,2025-02-18,Client Entertainment,Ruth's Chris Steak House,279.02,Corporate Card,1,Marcus Oyelaran,
+CLM-10034,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2025-02-15,2025-02-18,,Training,Udemy,1887.69,Corporate Card,0,,Annual license renewal
+CLM-10035,E0060,Bianca,Rodriguez,Information Technology,Austin,TX,78701,2025-02-04,2025-02-18,,Airfare,United Airlines,901.51,Corporate Card,0,,Client visit
+CLM-10036,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2025-02-16,2025-02-18,2025-02-24,Client Entertainment,Ticketmaster,,ACH Reimbursement,1,Marcus Oyelaran,Annual license renewal
+CLM-10037,E0053,Luis,Stewart,Sales,Austin,TX,78701,2025-01-30,2025-02-19,2025-03-06,Software,Adobe,229.70,Corporate Card,1,Tamika Robinson,Receipt attached
+CLM-10038,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2025-02-08,2025-02-19,,Software,Zoom,380.61,Cash,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10039,E0031,José,White,Operations,Portland,OR,97204,2025-01-31,2025-02-19,2025-03-04,Software,Adobe,862.56,Personal Card,1,Walter Brzezinski,
+CLM-10040,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2025-02-06,2025-02-22,,Training,Udemy,627.39,Personal Card,0,,
+CLM-10041,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2025-02-07,2025-02-25,2025-03-04,,Office Depot,285.45,ACH Reimbursement,1,Gabriela Montoya,Resubmitted
+CLM-10042,E0042,Kathryn,Farouk,Marketing,Denver,CO,80202,2025-02-15,2025-02-25,2025-03-06,Lodging,Marriott,681.84,Personal Card,1,Gabriela Montoya,
+CLM-10043,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2025-02-11,2025-02-26,2025-02-28,Office Supplies,Costco,104.44,,1,Tamika Robinson,Taxi to/from airport
+CLM-10044,E0006,Patricia,Dubois,Marketing,Portland,OR,97204,2025-02-09,2025-02-28,2025-03-11,Ground Transportation,Lyft,26.63,Corporate Card,1,Gabriela Montoya,Receipt missing
+CLM-10045,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,2025-02-23,2025-03-01,2025-03-10,Software,Microsoft,47.49,,1,Sandeep Krishnan,"Conference registration, includes workshop"
+CLM-10046,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2025-02-12,2025-03-01,2025-03-05,Lodging,Holiday Inn Express,570.41,Corporate Card,1,Walter Brzezinski,
+CLM-10047,E0014,Jessica,Nielsen,Finance,Portland,OR,97204,2025-02-21,2025-03-02,2025-03-08,Client Entertainment,Ruth's Chris Steak House,147.62,Corporate Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10048,E0057,Rahul,MacDonald,Human Resources,Portland,OR,97204,2025-02-27,2025-03-03,2025-03-09,Training,Udemy,861.32,,1,Marcus Oyelaran,
+CLM-10049,E0047,Philip,Read,Sales,Denver,CO,80202,2025-02-26,2025-03-04,2025-03-15,Software,Atlassian,684.87,Corporate Card,1,Tamika Robinson,Resubmitted
+CLM-10050,E0030,Hannah,Fitzgerald,Marketing,Austin,TX,78701,2025-02-25,2025-03-04,2025-03-15,Software,Zoom,930.11,Corporate Card,1,Gabriela Montoya,
+CLM-10051,E0025,Brian,Al-Sayed,Sales,Austin,TX,78701,2025-02-28,2025-03-07,2025-03-10,Lodging,Holiday Inn Express,1280.53,ACH Reimbursement,1,Tamika Robinson,Split with marketing budget
+CLM-10052,E0021,Anthony,Ramírez,Finance,Austin,TX,78701,2025-02-18,2025-03-09,2025-03-22,Training,LinkedIn Learning,1335.98,Corporate Card,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10053,E0047,Philip,Read,Sales,Denver,CO,80202,2025-02-28,2025-03-10,2025-03-15,Software,Microsoft,572.51,Corporate Card,1,Tamika Robinson,
+CLM-10054,E0002,Maria,Williams,Sales,Newark,NJ,07102,2025-02-24,2025-03-10,2025-03-23,Ground Transportation,Uber,27.54,Corporate Card,1,Tamika Robinson,Q-end close travel
+CLM-10055,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2025-03-09,2025-03-10,2025-03-15,Airfare,Southwest Airlines,761.33,Corporate Card,1,Eleanor Whitfield,See email from 3/14
+CLM-10056,E0015,Charles,Chen,Information Technology,Portland,OR,97204,2025-02-21,2025-03-12,2025-03-18,Airfare,United Airlines,552.76,Corporate Card,1,Sandeep Krishnan,Receipt missing
+CLM-10057,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-03-07,2025-03-14,2025-03-23,Training,LinkedIn Learning,408.49,Personal Card,1,Eleanor Whitfield,
+CLM-10058,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-02-24,2025-03-14,2025-03-24,Ground Transportation,,219.57,Corporate Card,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10059,E0016,Karen,Andersen,Sales,Austin,TX,78701,2025-02-28,2025-03-15,2025-03-27,Ground Transportation,Enterprise Rent-A-Car,102.06,ACH Reimbursement,1,Tamika Robinson,
+CLM-10060,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2025-03-07,2025-03-15,2025-03-16,Ground Transportation,Hertz,,ACH Reimbursement,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10061,E0042,Kathryn,Farouk,Marketing,Denver,CO,80202,,2025-03-15,,Training,LinkedIn Learning,,Corporate Card,0,,Q-end close travel
+CLM-10062,E0005,Michael,Walker,Sales,Boston,MA,02108,2025-03-10,2025-03-16,2025-03-18,Software,Microsoft,564.10,,1,Tamika Robinson,
+CLM-10063,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,2025-02-25,2025-03-16,2025-03-31,Client Entertainment,Ruth's Chris Steak House,436.91,Corporate Card,1,Sandeep Krishnan,Q-end close travel
+CLM-10064,E0022,Mei,Kim,Operations,Austin,TX,78701,2025-02-26,2025-03-17,2025-03-24,,The Cheesecake Factory,74.22,Personal Card,1,Walter Brzezinski,"Vendor said ""non-refundable"""
+CLM-10065,E0007,David,Lee,Marketing,Seattle,WA,98104,2025-03-08,2025-03-17,2025-03-29,Airfare,United Airlines,784.90,Personal Card,1,Gabriela Montoya,Split with marketing budget
+CLM-10066,E0036,Fatima,McDonald,Sales,Seattle,WA,98104,2025-03-09,2025-03-18,2025-03-23,Software,Atlassian,,Corporate Card,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10067,E0038,Catherine,Hernandez,Finance,Portland,OR,97204,2025-03-07,,2025-03-21,Ground Transportation,Lyft,149.56,ACH Reimbursement,1,Eleanor Whitfield,Split with marketing budget
+CLM-10068,E0054,Ingrid,O'Brien,Information Technology,Newark,NJ,07102,2025-03-19,2025-03-20,2025-04-04,Software,Adobe,988.70,ACH Reimbursement,1,Sandeep Krishnan,Resubmitted
+CLM-10069,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2025-03-09,2025-03-21,2025-03-31,Software,Atlassian,849.04,Corporate Card,1,Walter Brzezinski,Receipt missing
+CLM-10070,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2025-03-07,2025-03-22,,Software,Microsoft,552.22,Corporate Card,0,,Client visit
+CLM-10071,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2025-03-14,2025-03-23,2025-03-26,Software,Atlassian,888.34,ACH Reimbursement,1,Walter Brzezinski,
+CLM-10072,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,2025-03-22,2025-03-25,2025-04-09,Meals,Starbucks,125.14,Personal Card,1,Sandeep Krishnan,Receipt attached
+CLM-10073,E0001,James,Petrov,Marketing,Portland,OR,97204,2025-03-23,2025-03-28,2025-04-08,Office Supplies,Costco,21.12,Personal Card,1,Gabriela Montoya,Annual license renewal
+CLM-10074,E0057,Rahul,MacDonald,Human Resources,Portland,OR,97204,2025-03-17,2025-03-28,,Software,Adobe,663.89,Personal Card,0,,
+CLM-10075,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2025-03-14,2025-03-29,2025-04-08,Client Entertainment,Ruth's Chris Steak House,472.27,Corporate Card,1,Eleanor Whitfield,Taxi to/from airport
+CLM-10076,E0006,Patricia,Dubois,Marketing,Portland,OR,97204,2025-03-20,2025-03-29,2025-04-01,Software,Atlassian,1021.85,ACH Reimbursement,1,Gabriela Montoya,Per diem exceeded - manager OK'd
+CLM-10077,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2025-03-13,2025-03-30,2025-04-04,Client Entertainment,Ticketmaster,595.24,Corporate Card,1,Sandeep Krishnan,Split with marketing budget
+CLM-10078,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2025-03-22,2025-03-30,2025-04-06,Lodging,Hyatt Regency,,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10079,E0056,Chloe,Volkov,Sales,Newark,NJ,07102,2025-03-10,2025-03-30,2025-04-13,Lodging,Marriott,460.42,Corporate Card,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10080,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,2025-03-29,2025-04-01,2025-04-11,Meals,Starbucks,72.43,Corporate Card,1,Eleanor Whitfield,Taxi to/from airport
+CLM-10081,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,2025-03-29,2025-04-02,2025-04-14,Lodging,Holiday Inn Express,1377.18,,1,Eleanor Whitfield,Receipt attached
+CLM-10082,E0038,Catherine,Hernandez,Finance,Portland,OR,97204,2025-03-14,2025-04-03,2025-04-14,Meals,Chipotle,38.55,Cash,1,Eleanor Whitfield,
+CLM-10083,E0003,Robert,Miller,Finance,Newark,NJ,07102,2025-03-30,2025-04-03,2025-04-06,Training,Coursera,1810.00,,1,Eleanor Whitfield,Q-end close travel
+CLM-10084,E0053,Luis,Stewart,Sales,Austin,TX,78701,2025-03-22,2025-04-05,2025-04-15,Airfare,,839.28,Corporate Card,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10085,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2025-04-04,2025-04-06,,Office Supplies,Office Depot,299.25,Corporate Card,0,,Taxi to/from airport
+CLM-10086,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2025-03-27,2025-04-08,,Training,LinkedIn Learning,524.40,Corporate Card,0,,Annual license renewal
+CLM-10087,E0017,Daniel,Hall,Sales,Boston,MA,02108,,2025-04-08,2025-04-15,Airfare,Delta Air Lines,261.73,Corporate Card,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10088,E0040,Kristin,Reid,Sales,Portland,OR,97204,2025-03-26,2025-04-09,2025-04-13,Training,Coursera,1459.42,Cash,1,Tamika Robinson,Annual license renewal
+CLM-10089,E0015,Charles,Chen,Information Technology,Portland,OR,97204,2025-03-22,2025-04-09,2025-04-10,Lodging,Hilton,,Personal Card,1,Sandeep Krishnan,"Team lunch, 6 attendees"
+CLM-10090,E0019,Matthew,Sharma,Operations,Newark,NJ,07102,2025-03-31,2025-04-10,2025-04-19,Client Entertainment,The Capital Grille,182.52,Corporate Card,1,Walter Brzezinski,See email from 3/14
+CLM-10091,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2025-03-30,2025-04-10,,Office Supplies,Staples,287.12,ACH Reimbursement,0,,Annual license renewal
+CLM-10092,E0048,Teresa,Davis,Sales,Portland,OR,97204,,2025-04-11,2025-04-26,Client Entertainment,Topgolf,792.93,Corporate Card,1,Tamika Robinson,See email from 3/14
+CLM-10093,E0005,Michael,Walker,Sales,Boston,MA,02108,2025-04-05,2025-04-12,2025-04-25,Training,Coursera,1829.77,Corporate Card,1,Tamika Robinson,Split with marketing budget
+CLM-10094,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,2025-04-09,2025-04-12,2025-04-25,Office Supplies,Staples,109.88,Personal Card,1,Sandeep Krishnan,Resubmitted
+CLM-10095,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,2025-04-01,2025-04-12,2025-04-15,Meals,Chipotle,94.59,Corporate Card,1,Sandeep Krishnan,Per diem exceeded - manager OK'd
+CLM-10096,E0015,Charles,Chen,Information Technology,Portland,OR,97204,2025-03-25,2025-04-14,,Software,Adobe,91.42,Corporate Card,1,Sandeep Krishnan,See email from 3/14
+CLM-10097,E0003,Robert,Miller,Finance,Newark,NJ,07102,2025-03-26,2025-04-15,2025-04-29,Lodging,Marriott,255.81,Corporate Card,1,Eleanor Whitfield,Split with marketing budget
+CLM-10098,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2025-04-12,2025-04-15,2025-04-23,Airfare,Alaska Airlines,829.31,ACH Reimbursement,1,Eleanor Whitfield,Annual license renewal
+CLM-10099,E0047,Philip,Read,Sales,Denver,CO,80202,2025-04-11,2025-04-17,,Ground Transportation,Lyft,208.86,Personal Card,0,,Receipt attached
+CLM-10100,E0038,Catherine,Hernandez,Finance,Portland,OR,97204,2025-03-30,2025-04-17,2025-04-18,Ground Transportation,Uber,316.44,Corporate Card,1,Eleanor Whitfield,Client visit
+CLM-10101,E0007,David,Lee,Marketing,Seattle,WA,98104,2025-04-08,2025-04-18,2025-04-23,Training,Coursera,617.47,Personal Card,1,Gabriela Montoya,Per diem exceeded - manager OK'd
+CLM-10102,E0016,Karen,Andersen,Sales,Austin,TX,78701,2025-04-18,2025-04-19,2025-04-21,Software,Zoom,413.33,,1,Tamika Robinson,
+CLM-10103,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2025-04-12,2025-04-20,2025-04-27,Airfare,Southwest Airlines,937.83,Corporate Card,1,Gabriela Montoya,Q-end close travel
+CLM-10104,E0003,Robert,Miller,Finance,Newark,NJ,07102,2025-04-12,2025-04-20,2025-05-04,Client Entertainment,Topgolf,861.71,ACH Reimbursement,1,Eleanor Whitfield,Receipt missing
+CLM-10105,E0015,Charles,Chen,Information Technology,Portland,OR,97204,2025-04-17,2025-04-20,,Client Entertainment,Topgolf,446.99,Personal Card,0,,Taxi to/from airport
+CLM-10106,E0056,Chloe,Volkov,Sales,Newark,NJ,07102,2025-04-16,2025-04-20,2025-05-05,Ground Transportation,Enterprise Rent-A-Car,170.93,Corporate Card,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10107,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2025-04-08,2025-04-21,2025-04-28,Airfare,Southwest Airlines,463.25,Corporate Card,1,Walter Brzezinski,Resubmitted
+CLM-10108,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2025-04-09,2025-04-24,2025-04-29,Meals,Starbucks,60.20,Corporate Card,1,Gabriela Montoya,Split with marketing budget
+CLM-10109,E0060,Bianca,Rodriguez,Information Technology,Austin,TX,78701,2025-04-17,2025-04-24,2025-05-08,Lodging,Hilton,226.32,Personal Card,1,Sandeep Krishnan,Resubmitted
+CLM-10110,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,2025-04-05,2025-04-25,2025-05-08,Ground Transportation,Lyft,28.48,Corporate Card,1,Eleanor Whitfield,
+CLM-10111,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2025-04-12,2025-04-25,2025-04-26,Client Entertainment,Ticketmaster,655.35,Personal Card,1,Gabriela Montoya,See email from 3/14
+CLM-10112,E0038,Catherine,Hernandez,Finance,Portland,OR,97204,2025-04-19,2025-04-26,2025-05-04,Ground Transportation,Lyft,186.98,Corporate Card,1,Eleanor Whitfield,Q-end close travel
+CLM-10113,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2025-04-20,2025-04-27,2025-05-09,Airfare,Alaska Airlines,324.72,ACH Reimbursement,1,Eleanor Whitfield,Annual license renewal
+CLM-10114,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2025-04-25,2025-04-27,2025-04-28,Software,Atlassian,1039.07,Corporate Card,1,Tamika Robinson,
+CLM-10115,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2025-04-08,2025-04-28,,Office Supplies,Amazon,10.04,Corporate Card,1,Gabriela Montoya,"Conference registration, includes workshop"
+CLM-10116,E0054,Ingrid,O'Brien,Information Technology,Newark,NJ,07102,2025-04-26,2025-04-29,2025-05-10,Training,Udemy,397.78,,1,Sandeep Krishnan,Resubmitted
+CLM-10117,E0053,Luis,Stewart,Sales,Austin,TX,78701,2025-04-23,2025-05-02,2025-05-07,Training,Becker Professional Education,838.60,Personal Card,1,Tamika Robinson,Client visit
+CLM-10118,E0030,Hannah,Fitzgerald,Marketing,Austin,TX,78701,2025-04-18,2025-05-02,2025-05-11,Office Supplies,Office Depot,69.49,Personal Card,1,Gabriela Montoya,"Vendor said ""non-refundable"""
+CLM-10119,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2025-04-26,2025-05-05,2025-05-20,Client Entertainment,Ticketmaster,282.58,Corporate Card,1,Marcus Oyelaran,Q-end close travel
+CLM-10120,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2025-04-28,2025-05-06,2025-05-07,Software,Atlassian,942.17,ACH Reimbursement,1,Gabriela Montoya,See email from 3/14
+CLM-10121,E0038,Catherine,Hernandez,Finance,Portland,OR,97204,2025-04-21,2025-05-09,2025-05-17,Software,Atlassian,1111.24,Corporate Card,1,Eleanor Whitfield,Per diem exceeded - manager OK'd
+CLM-10122,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,,2025-05-13,2025-05-27,Office Supplies,Amazon,315.28,Corporate Card,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10123,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2025-04-24,2025-05-13,2025-05-24,Ground Transportation,Enterprise Rent-A-Car,37.41,Corporate Card,1,Eleanor Whitfield,Receipt missing
+CLM-10124,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2025-05-08,2025-05-14,2025-05-28,Ground Transportation,Enterprise Rent-A-Car,126.07,ACH Reimbursement,1,Gabriela Montoya,Receipt missing
+CLM-10125,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2025-05-14,2025-05-15,2025-05-16,Office Supplies,Amazon,194.11,Corporate Card,1,Eleanor Whitfield,Split with marketing budget
+CLM-10126,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2025-05-01,2025-05-16,,Client Entertainment,Topgolf,131.98,Corporate Card,0,,"Vendor said ""non-refundable"""
+CLM-10127,E0004,Linda,Nguyen,Operations,Austin,TX,78701,2025-05-11,2025-05-16,2025-05-24,Ground Transportation,Hertz,105.92,Corporate Card,1,Walter Brzezinski,Receipt attached
+CLM-10128,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2025-05-07,2025-05-17,2025-05-29,Training,Coursera,1028.42,Personal Card,1,Gabriela Montoya,
+CLM-10129,E0040,Kristin,Reid,Sales,Portland,OR,97204,2025-04-29,2025-05-18,2025-06-02,Software,Zoom,612.11,Personal Card,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10130,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2025-04-29,2025-05-19,,Airfare,Southwest Airlines,526.73,Corporate Card,0,,Annual license renewal
+CLM-10131,E0003,Robert,Miller,Finance,Newark,NJ,07102,2025-04-30,2025-05-19,2025-06-03,Airfare,Southwest Airlines,683.49,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10132,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2025-05-03,2025-05-22,2025-05-28,Airfare,Alaska Airlines,673.93,Corporate Card,1,Eleanor Whitfield,
+CLM-10133,E0017,Daniel,Hall,Sales,Boston,MA,02108,2025-05-10,2025-05-23,2025-06-02,Lodging,Hyatt Regency,1201.03,Corporate Card,1,Tamika Robinson,
+CLM-10134,E0050,Yuki,Anderson,Finance,Boston,MA,02108,2025-05-17,2025-05-23,2025-06-07,Lodging,,311.06,Corporate Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10135,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2025-05-21,2025-05-26,2025-06-03,Meals,Chipotle,51.42,ACH Reimbursement,1,Marcus Oyelaran,"Conference registration, includes workshop"
+CLM-10136,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2025-05-27,2025-05-28,2025-06-08,Airfare,United Airlines,631.86,Personal Card,1,Eleanor Whitfield,
+CLM-10137,E0036,Fatima,McDonald,Sales,Seattle,WA,98104,2025-05-21,2025-05-30,,Software,Microsoft,653.97,Corporate Card,0,,"Conference registration, includes workshop"
+CLM-10138,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2025-05-28,2025-05-30,,Software,Zoom,73.20,Corporate Card,0,,
+CLM-10139,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-05-13,2025-05-31,2025-06-05,Airfare,Alaska Airlines,318.86,Corporate Card,1,Eleanor Whitfield,Taxi to/from airport
+CLM-10140,E0047,Philip,Read,Sales,Denver,CO,80202,2025-05-13,2025-06-01,2025-06-08,Training,LinkedIn Learning,1367.21,Corporate Card,1,Tamika Robinson,Receipt attached
+CLM-10141,E0009,William,Jones,Marketing,Newark,NJ,07102,2025-05-26,2025-06-01,2025-06-06,Software,Atlassian,366.40,Corporate Card,1,Gabriela Montoya,Per diem exceeded - manager OK'd
+CLM-10142,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-05-24,2025-06-03,2025-06-11,Ground Transportation,Uber,47.69,Corporate Card,1,Eleanor Whitfield,Q-end close travel
+CLM-10143,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2025-05-16,2025-06-04,2025-06-05,Software,Atlassian,272.41,Corporate Card,1,Marcus Oyelaran,"Conference registration, includes workshop"
+CLM-10144,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2025-05-23,2025-06-05,2025-06-17,Meals,Starbucks,8.87,Corporate Card,1,Tamika Robinson,
+CLM-10145,E0019,Matthew,Sharma,Operations,Newark,NJ,07102,2025-05-23,2025-06-07,,Meals,Starbucks,113.21,Corporate Card,0,,
+CLM-10146,E0040,Kristin,Reid,Sales,Portland,OR,97204,2025-05-24,2025-06-08,2025-06-17,Airfare,Alaska Airlines,822.93,ACH Reimbursement,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10147,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2025-06-07,2025-06-11,,Client Entertainment,The Capital Grille,388.98,Cash,0,,
+CLM-10148,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-05-31,2025-06-11,2025-06-15,Office Supplies,Costco,204.09,Corporate Card,1,Tamika Robinson,Q-end close travel
+CLM-10149,E0016,Karen,Andersen,Sales,Austin,TX,78701,2025-06-09,2025-06-15,2025-06-29,Software,Zoom,921.22,,1,Tamika Robinson,"Team lunch, 6 attendees"
+CLM-10150,E0025,Brian,Al-Sayed,Sales,Austin,TX,78701,2025-06-05,2025-06-16,2025-06-30,Software,Atlassian,761.01,Corporate Card,1,Tamika Robinson,Split with marketing budget
+CLM-10151,E0050,Yuki,Anderson,Finance,Boston,MA,02108,2025-06-09,2025-06-16,2025-06-27,Meals,Chipotle,133.17,Corporate Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10152,E0057,Rahul,MacDonald,Human Resources,Portland,OR,97204,2025-06-14,2025-06-19,2025-06-23,Client Entertainment,Topgolf,570.92,Corporate Card,1,Marcus Oyelaran,Q-end close travel
+CLM-10153,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2025-06-02,2025-06-19,2025-06-26,Airfare,United Airlines,598.22,Personal Card,1,Marcus Oyelaran,"Team lunch, 6 attendees"
+CLM-10154,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2025-06-19,2025-06-21,2025-07-05,Ground Transportation,Uber,115.37,Corporate Card,1,Tamika Robinson,
+CLM-10155,E0022,Mei,Kim,Operations,Austin,TX,78701,2025-06-11,2025-06-21,2025-07-03,Airfare,Alaska Airlines,427.44,ACH Reimbursement,1,Walter Brzezinski,
+CLM-10156,E0027,Stephen,Gallagher,Marketing,Denver,CO,80202,2025-06-13,2025-06-22,2025-07-04,Ground Transportation,Hertz,49.27,Corporate Card,1,Gabriela Montoya,
+CLM-10157,E0054,Ingrid,O'Brien,Information Technology,Newark,NJ,07102,2025-06-22,2025-06-25,2025-07-05,Meals,Panera Bread,23.10,Corporate Card,1,Sandeep Krishnan,"Conference registration, includes workshop"
+CLM-10158,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-06-16,2025-06-25,2025-07-03,Lodging,Holiday Inn Express,288.03,Corporate Card,1,Tamika Robinson,Taxi to/from airport
+CLM-10159,E0004,Linda,Nguyen,Operations,Austin,TX,78701,2025-06-22,2025-06-28,2025-07-11,Client Entertainment,The Capital Grille,815.45,Corporate Card,1,Walter Brzezinski,See email from 3/14
+CLM-10160,E0056,Chloe,Volkov,Sales,Newark,NJ,07102,2025-06-29,2025-06-30,2025-07-12,Software,Microsoft,,Corporate Card,1,Tamika Robinson,
+CLM-10161,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,,2025-07-01,2025-07-11,Client Entertainment,Ticketmaster,606.28,Corporate Card,1,Eleanor Whitfield,Receipt attached
+CLM-10162,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2025-07-01,2025-07-03,2025-07-10,Training,Becker Professional Education,2000.66,Corporate Card,1,Marcus Oyelaran,
+CLM-10163,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2025-06-23,,2025-07-12,Lodging,Hilton,1268.00,Personal Card,1,Marcus Oyelaran,See email from 3/14
+CLM-10164,E0033,Renée,Johnson,Sales,Boston,MA,02108,2025-07-03,2025-07-04,2025-07-18,Training,Coursera,1133.88,Personal Card,1,Tamika Robinson,
+CLM-10165,E0036,Fatima,McDonald,Sales,Seattle,WA,98104,2025-06-19,2025-07-04,2025-07-09,Meals,The Cheesecake Factory,54.46,Personal Card,1,Tamika Robinson,Client visit
+CLM-10166,E0057,Rahul,MacDonald,Human Resources,Portland,OR,97204,2025-06-21,2025-07-04,2025-07-07,Office Supplies,Costco,348.17,Corporate Card,1,Marcus Oyelaran,Client visit
+CLM-10167,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-06-25,2025-07-04,2025-07-10,Lodging,Hyatt Regency,528.02,,1,Eleanor Whitfield,Client visit
+CLM-10168,E0031,José,White,Operations,Portland,OR,97204,2025-06-22,2025-07-06,2025-07-09,Lodging,Hyatt Regency,654.76,Corporate Card,1,Walter Brzezinski,
+CLM-10169,E0047,Philip,Read,Sales,Denver,CO,80202,2025-06-26,2025-07-07,,Client Entertainment,Ticketmaster,835.98,ACH Reimbursement,0,,
+CLM-10170,E0060,Bianca,Rodriguez,Information Technology,Austin,TX,78701,2025-07-06,2025-07-09,2025-07-21,Software,Microsoft,194.43,Cash,1,Sandeep Krishnan,"Conference registration, includes workshop"
+CLM-10171,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2025-07-02,2025-07-09,,Training,Udemy,733.67,Corporate Card,0,,Q-end close travel
+CLM-10172,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-07-11,2025-07-12,2025-07-23,Lodging,Marriott,808.52,Personal Card,1,Tamika Robinson,"Team lunch, 6 attendees"
+CLM-10173,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2025-07-07,2025-07-12,2025-07-13,Office Supplies,Office Depot,342.26,Corporate Card,1,Gabriela Montoya,Per diem exceeded - manager OK'd
+CLM-10174,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2025-06-27,2025-07-15,2025-07-20,Client Entertainment,Ruth's Chris Steak House,550.75,Personal Card,1,Tamika Robinson,Taxi to/from airport
+CLM-10175,E0053,Luis,Stewart,Sales,Austin,TX,78701,2025-06-29,2025-07-15,2025-07-28,Meals,The Cheesecake Factory,12.07,Personal Card,1,Tamika Robinson,Taxi to/from airport
+CLM-10176,E0031,José,White,Operations,Portland,OR,97204,2025-07-02,2025-07-17,2025-07-20,Ground Transportation,Lyft,232.88,Corporate Card,1,Walter Brzezinski,Resubmitted
+CLM-10177,E0007,David,Lee,Marketing,Seattle,WA,98104,2025-07-16,2025-07-19,2025-07-29,Software,Atlassian,1037.97,Corporate Card,1,Gabriela Montoya,
+CLM-10178,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2025-07-10,2025-07-19,2025-07-20,Ground Transportation,Enterprise Rent-A-Car,136.73,Corporate Card,1,Tamika Robinson,
+CLM-10179,E0019,Matthew,Sharma,Operations,Newark,NJ,07102,2025-07-16,2025-07-21,2025-07-29,Office Supplies,Costco,118.59,Personal Card,1,Walter Brzezinski,
+CLM-10180,E0029,Andrew,Van Der Berg,Sales,Newark,NJ,07102,2025-07-05,2025-07-22,2025-07-23,Training,Coursera,,Corporate Card,1,Tamika Robinson,
+CLM-10181,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2025-07-19,2025-07-22,2025-08-04,Client Entertainment,The Capital Grille,312.09,Cash,1,Walter Brzezinski,"Conference registration, includes workshop"
+CLM-10182,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2025-07-09,2025-07-24,2025-08-06,Ground Transportation,Uber,83.27,Corporate Card,1,Eleanor Whitfield,See email from 3/14
+CLM-10183,E0013,Thomas,Gupta,Human Resources,Austin,TX,78701,2025-07-17,2025-07-24,2025-08-03,Meals,Panera Bread,64.92,Personal Card,1,Marcus Oyelaran,Annual license renewal
+CLM-10184,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2025-07-26,2025-07-27,2025-08-03,Lodging,Holiday Inn Express,1326.79,Cash,1,Marcus Oyelaran,
+CLM-10185,E0038,Catherine,Hernandez,Finance,Portland,OR,97204,2025-07-19,2025-07-27,2025-08-10,Ground Transportation,Uber,349.60,Corporate Card,1,Eleanor Whitfield,Per diem exceeded - manager OK'd
+CLM-10186,E0056,Chloe,Volkov,Sales,Newark,NJ,07102,2025-07-10,2025-07-27,2025-08-08,Software,Zoom,536.32,Corporate Card,1,Tamika Robinson,
+CLM-10187,E0042,Kathryn,Farouk,Marketing,Denver,CO,80202,2025-07-20,2025-07-29,2025-08-07,Training,Becker Professional Education,270.55,Personal Card,1,Gabriela Montoya,
+CLM-10188,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-07-17,2025-07-29,,Meals,Starbucks,80.44,Personal Card,0,,Annual license renewal
+CLM-10189,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2025-07-23,2025-07-29,,Client Entertainment,Ticketmaster,598.61,Corporate Card,0,,Annual license renewal
+CLM-10190,E0053,Luis,Stewart,Sales,Austin,TX,78701,2025-07-11,2025-07-29,2025-08-13,Ground Transportation,Enterprise Rent-A-Car,188.52,Corporate Card,1,Tamika Robinson,
+CLM-10191,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-07-23,2025-07-30,2025-07-31,Software,Atlassian,1068.52,Personal Card,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10192,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2025-07-17,2025-07-30,2025-08-13,Airfare,Delta Air Lines,236.92,Personal Card,1,Sandeep Krishnan,
+CLM-10193,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2025-07-30,2025-07-31,2025-08-01,Lodging,Marriott,1295.07,Personal Card,1,Tamika Robinson,Annual license renewal
+CLM-10194,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2025-07-26,2025-08-01,2025-08-12,Software,Atlassian,,Corporate Card,1,Gabriela Montoya,
+CLM-10195,E0031,José,White,Operations,Portland,OR,97204,2025-07-26,2025-08-01,2025-08-16,Ground Transportation,Hertz,133.93,Corporate Card,1,Walter Brzezinski,
+CLM-10196,E0004,Linda,Nguyen,Operations,Austin,TX,78701,2025-07-18,2025-08-04,,Meals,Starbucks,34.74,Cash,1,Walter Brzezinski,Client visit
+CLM-10197,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2025-08-04,2025-08-05,2025-08-06,Meals,Chipotle,123.02,ACH Reimbursement,1,Eleanor Whitfield,Annual license renewal
+CLM-10198,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2025-08-03,2025-08-07,,Airfare,Alaska Airlines,455.17,ACH Reimbursement,1,Walter Brzezinski,
+CLM-10199,E0016,Karen,Andersen,Sales,Austin,TX,78701,2025-07-31,2025-08-07,2025-08-18,Ground Transportation,Uber,324.09,Personal Card,1,Tamika Robinson,Taxi to/from airport
+CLM-10200,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2025-07-22,2025-08-10,,Office Supplies,Costco,,Corporate Card,0,,Q-end close travel
+CLM-10201,E0018,Nancy,Stuart,Finance,Denver,CO,80202,2025-08-03,2025-08-11,2025-08-12,Airfare,Alaska Airlines,,ACH Reimbursement,1,Eleanor Whitfield,
+CLM-10202,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2025-08-08,2025-08-13,2025-08-21,Meals,The Cheesecake Factory,49.80,Corporate Card,1,Eleanor Whitfield,Receipt attached
+CLM-10203,E0013,Thomas,Gupta,Human Resources,Austin,TX,78701,2025-08-01,2025-08-15,,Client Entertainment,The Capital Grille,78.70,Corporate Card,0,,
+CLM-10204,E0020,Priya,Phillips,Marketing,Newark,NJ,07102,2025-08-14,2025-08-15,,Ground Transportation,Lyft,349.16,Corporate Card,0,,Q-end close travel
+CLM-10205,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-08-07,2025-08-17,,Office Supplies,Costco,50.17,Personal Card,0,,Q-end close travel
+CLM-10206,E0003,Robert,Miller,Finance,Newark,NJ,07102,2025-08-12,2025-08-19,2025-08-29,Ground Transportation,Hertz,260.28,Corporate Card,1,Eleanor Whitfield,Receipt missing
+CLM-10207,E0054,Ingrid,O'Brien,Information Technology,Newark,NJ,07102,2025-08-16,2025-08-19,2025-08-26,Client Entertainment,Ticketmaster,260.64,Personal Card,1,Sandeep Krishnan,
+CLM-10208,E0044,Alison,St. James,Finance,Newark,NJ,07102,2025-08-01,2025-08-21,2025-08-22,Airfare,Alaska Airlines,544.62,Corporate Card,1,Eleanor Whitfield,
+CLM-10209,E0007,David,Lee,Marketing,Seattle,WA,98104,2025-08-07,2025-08-23,2025-08-27,Office Supplies,Costco,322.49,Corporate Card,1,Gabriela Montoya,Taxi to/from airport
+CLM-10210,E0025,Brian,Al-Sayed,Sales,Austin,TX,78701,2025-08-16,2025-08-23,2025-09-06,Ground Transportation,Enterprise Rent-A-Car,79.03,Corporate Card,1,Tamika Robinson,Client visit
+CLM-10211,E0042,Kathryn,Farouk,Marketing,Denver,CO,80202,2025-08-14,2025-08-25,2025-09-07,Office Supplies,Costco,226.39,ACH Reimbursement,1,Gabriela Montoya,Annual license renewal
+CLM-10212,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2025-08-25,2025-08-26,,Training,LinkedIn Learning,852.48,Corporate Card,0,,Client visit
+CLM-10213,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2025-08-07,2025-08-26,2025-09-01,Lodging,Holiday Inn Express,792.66,Corporate Card,1,Eleanor Whitfield,Receipt attached
+CLM-10214,E0017,Daniel,Hall,Sales,Boston,MA,02108,2025-08-25,2025-08-27,2025-09-11,Lodging,Hilton,1351.73,Corporate Card,1,Tamika Robinson,Receipt attached
+CLM-10215,E0017,Daniel,Hall,Sales,Boston,MA,02108,2025-08-10,2025-08-28,2025-09-06,Ground Transportation,Lyft,254.26,Corporate Card,1,Tamika Robinson,
+CLM-10216,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2025-08-14,2025-08-29,2025-09-02,Ground Transportation,Lyft,124.11,Corporate Card,1,Marcus Oyelaran,
+CLM-10217,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2025-08-13,2025-08-29,2025-08-31,Ground Transportation,Enterprise Rent-A-Car,,Corporate Card,1,Marcus Oyelaran,Split with marketing budget
+CLM-10218,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2025-08-16,2025-08-30,2025-09-13,Software,Microsoft,355.70,Corporate Card,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10219,E0031,José,White,Operations,Portland,OR,97204,2025-08-16,2025-08-31,2025-09-10,Airfare,Delta Air Lines,697.91,Corporate Card,1,Walter Brzezinski,See email from 3/14
+CLM-10220,E0017,Daniel,Hall,Sales,Boston,MA,02108,2025-08-20,2025-09-02,,Office Supplies,Amazon,86.10,Cash,0,,
+CLM-10221,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2025-08-19,2025-09-03,2025-09-17,Training,Udemy,234.58,Corporate Card,1,Walter Brzezinski,See email from 3/14
+CLM-10222,E0042,Kathryn,Farouk,Marketing,Denver,CO,80202,2025-08-27,2025-09-05,2025-09-07,Lodging,Hilton,909.49,Personal Card,1,Gabriela Montoya,Receipt missing
+CLM-10223,E0054,Ingrid,O'Brien,Information Technology,Newark,NJ,07102,2025-08-21,2025-09-06,2025-09-14,Meals,Starbucks,94.53,ACH Reimbursement,1,Sandeep Krishnan,"Conference registration, includes workshop"
+CLM-10224,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2025-09-02,2025-09-06,2025-09-19,Training,LinkedIn Learning,1215.14,ACH Reimbursement,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10225,E0022,Mei,Kim,Operations,Austin,TX,78701,2025-08-20,2025-09-06,2025-09-08,Client Entertainment,Ruth's Chris Steak House,309.63,Cash,1,Walter Brzezinski,Q-end close travel
+CLM-10226,E0030,Hannah,Fitzgerald,Marketing,Austin,TX,78701,2025-09-03,2025-09-07,,Office Supplies,Costco,195.67,Corporate Card,0,,
+CLM-10227,E0044,Alison,St. James,Finance,Newark,NJ,07102,2025-08-30,2025-09-07,,Software,Microsoft,1068.63,Personal Card,0,,
+CLM-10228,E0027,Stephen,Gallagher,Marketing,Denver,CO,80202,2025-08-31,2025-09-09,2025-09-18,Client Entertainment,Topgolf,414.42,ACH Reimbursement,1,Gabriela Montoya,Annual license renewal
+CLM-10229,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2025-09-09,2025-09-10,2025-09-22,Software,Atlassian,623.10,ACH Reimbursement,1,Marcus Oyelaran,Receipt attached
+CLM-10230,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2025-08-31,2025-09-10,2025-09-23,Software,Adobe,1114.94,Corporate Card,1,Eleanor Whitfield,Receipt missing
+CLM-10231,E0044,Alison,St. James,Finance,Newark,NJ,07102,2025-08-22,2025-09-11,2025-09-18,Software,Microsoft,153.57,Corporate Card,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10232,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2025-08-25,2025-09-13,,Meals,,21.10,Corporate Card,0,,Q-end close travel
+CLM-10233,E0003,Robert,Miller,Finance,Newark,NJ,07102,2025-09-12,2025-09-13,2025-09-27,Ground Transportation,Enterprise Rent-A-Car,311.59,Corporate Card,1,Eleanor Whitfield,Split with marketing budget
+CLM-10234,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2025-09-11,2025-09-13,,Client Entertainment,Ticketmaster,275.93,,1,Marcus Oyelaran,
+CLM-10235,E0003,Robert,Miller,Finance,Newark,NJ,07102,2025-09-13,2025-09-14,,Software,Microsoft,873.53,Corporate Card,0,,See email from 3/14
+CLM-10236,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2025-09-04,2025-09-15,,Office Supplies,Staples,321.18,Personal Card,0,,"Conference registration, includes workshop"
+CLM-10237,E0030,Hannah,Fitzgerald,Marketing,Austin,TX,78701,2025-09-05,2025-09-18,2025-09-28,Software,Adobe,811.41,Corporate Card,1,Gabriela Montoya,Receipt missing
+CLM-10238,E0006,Patricia,Dubois,Marketing,Portland,OR,97204,2025-09-03,2025-09-18,2025-10-03,Training,Becker Professional Education,1321.75,Corporate Card,1,Gabriela Montoya,Q-end close travel
+CLM-10239,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2025-09-17,2025-09-19,,Lodging,Hyatt Regency,944.53,Personal Card,0,,
+CLM-10240,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2025-08-31,2025-09-19,2025-09-28,Client Entertainment,The Capital Grille,338.90,Cash,1,Eleanor Whitfield,Resubmitted
+CLM-10241,E0050,Yuki,Anderson,Finance,Boston,MA,02108,2025-09-01,2025-09-19,2025-10-01,Ground Transportation,Lyft,105.40,ACH Reimbursement,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10242,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2025-09-01,2025-09-21,2025-09-25,Office Supplies,Amazon,276.94,Corporate Card,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10243,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2025-09-05,2025-09-22,2025-10-03,Office Supplies,Amazon,372.66,ACH Reimbursement,1,Tamika Robinson,Receipt missing
+CLM-10244,E0038,Catherine,Hernandez,Finance,Portland,OR,97204,2025-09-07,2025-09-23,2025-09-29,Training,Udemy,2124.41,Personal Card,1,Eleanor Whitfield,
+CLM-10245,E0056,Chloe,Volkov,Sales,Newark,NJ,07102,2025-09-10,2025-09-24,,Software,Adobe,131.78,Corporate Card,0,,Client visit
+CLM-10246,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2025-09-04,,,Training,Coursera,1489.71,Personal Card,0,,See email from 3/14
+CLM-10247,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2025-09-17,2025-09-24,2025-10-09,Ground Transportation,Hertz,226.50,ACH Reimbursement,1,Gabriela Montoya,Taxi to/from airport
+CLM-10248,E0015,Charles,Chen,Information Technology,Portland,OR,97204,2025-09-09,2025-09-25,,Client Entertainment,Ticketmaster,435.13,Cash,0,,"Conference registration, includes workshop"
+CLM-10249,E0009,William,Jones,Marketing,Newark,NJ,07102,2025-09-22,2025-09-26,2025-10-06,Training,LinkedIn Learning,,Corporate Card,1,Gabriela Montoya,See email from 3/14
+CLM-10250,E0001,James,Petrov,Marketing,Portland,OR,97204,2025-09-15,2025-09-27,2025-10-04,Training,Becker Professional Education,449.95,Personal Card,1,Gabriela Montoya,"Conference registration, includes workshop"
+CLM-10251,E0040,Kristin,Reid,Sales,Portland,OR,97204,2025-09-08,2025-09-28,2025-10-08,Training,Coursera,,Corporate Card,1,Tamika Robinson,"Team lunch, 6 attendees"
+CLM-10252,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2025-09-11,2025-09-28,2025-10-04,Client Entertainment,The Capital Grille,195.55,Corporate Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10253,E0009,William,Jones,Marketing,Newark,NJ,07102,2025-09-23,2025-09-29,2025-10-06,Client Entertainment,Topgolf,785.09,ACH Reimbursement,1,Gabriela Montoya,
+CLM-10254,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2025-09-25,2025-09-30,2025-10-14,Software,Adobe,1158.42,ACH Reimbursement,1,Gabriela Montoya,"Team lunch, 6 attendees"
+CLM-10255,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-09-15,2025-09-30,2025-10-14,Ground Transportation,Uber,41.18,Corporate Card,1,Eleanor Whitfield,Annual license renewal
+CLM-10256,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2025-09-23,2025-10-02,2025-10-15,Airfare,Alaska Airlines,787.23,Corporate Card,1,Eleanor Whitfield,
+CLM-10257,E0031,José,White,Operations,Portland,OR,97204,2025-09-24,2025-10-04,2025-10-11,Software,Zoom,,Personal Card,1,Walter Brzezinski,"Conference registration, includes workshop"
+CLM-10258,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2025-09-29,2025-10-06,2025-10-19,Office Supplies,Costco,9.15,Personal Card,1,Eleanor Whitfield,Receipt missing
+CLM-10259,E0017,Daniel,Hall,Sales,Boston,MA,02108,2025-09-26,2025-10-08,2025-10-09,Ground Transportation,Uber,174.49,Personal Card,1,Tamika Robinson,"Team lunch, 6 attendees"
+CLM-10260,E0007,David,Lee,Marketing,Seattle,WA,98104,2025-10-01,2025-10-08,2025-10-17,Ground Transportation,Uber,300.81,,1,Gabriela Montoya,
+CLM-10261,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2025-09-24,2025-10-11,,Office Supplies,Staples,13.04,Cash,0,,Per diem exceeded - manager OK'd
+CLM-10262,E0053,Luis,Stewart,Sales,Austin,TX,78701,2025-09-25,2025-10-13,,Software,Microsoft,1107.00,Corporate Card,0,,See email from 3/14
+CLM-10263,E0022,Mei,Kim,Operations,Austin,TX,78701,2025-09-27,2025-10-14,2025-10-23,Office Supplies,Amazon,230.42,Corporate Card,1,Walter Brzezinski,Q-end close travel
+CLM-10264,E0022,Mei,Kim,Operations,Austin,TX,78701,2025-10-14,2025-10-19,2025-11-02,Airfare,United Airlines,561.01,Corporate Card,1,Walter Brzezinski,Receipt missing
+CLM-10265,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2025-10-04,2025-10-19,2025-10-30,Software,Microsoft,1181.75,Corporate Card,1,Tamika Robinson,Taxi to/from airport
+CLM-10266,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-10-06,2025-10-20,2025-10-24,Airfare,United Airlines,265.10,ACH Reimbursement,1,Tamika Robinson,"Team lunch, 6 attendees"
+CLM-10267,E0044,Alison,St. James,Finance,Newark,NJ,07102,2025-10-01,2025-10-20,,Airfare,United Airlines,602.29,,0,,See email from 3/14
+CLM-10268,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2025-10-14,2025-10-21,2025-10-27,Meals,Panera Bread,115.99,Corporate Card,1,Eleanor Whitfield,Annual license renewal
+CLM-10269,E0047,Philip,Read,Sales,Denver,CO,80202,2025-10-17,2025-10-22,,Ground Transportation,Uber,110.47,Corporate Card,0,,
+CLM-10270,E0005,Michael,Walker,Sales,Boston,MA,02108,2025-10-07,2025-10-23,2025-11-03,Meals,Panera Bread,11.78,Cash,1,Tamika Robinson,"Team lunch, 6 attendees"
+CLM-10271,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2025-10-22,2025-10-24,2025-11-02,Meals,Panera Bread,32.33,Personal Card,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10272,E0002,Maria,Williams,Sales,Newark,NJ,07102,2025-10-12,2025-10-24,2025-10-28,Client Entertainment,The Capital Grille,540.31,Cash,1,Tamika Robinson,Receipt attached See also prior claim
+CLM-10273,E0050,Yuki,Anderson,Finance,Boston,MA,02108,2025-10-08,2025-10-25,2025-11-02,Client Entertainment,The Capital Grille,566.93,Cash,1,Eleanor Whitfield,
+CLM-10274,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2025-10-05,2025-10-25,2025-11-04,Client Entertainment,Ticketmaster,506.07,Personal Card,1,Walter Brzezinski,Receipt missing
+CLM-10275,E0018,Nancy,Stuart,Finance,Denver,CO,80202,2025-10-12,,2025-11-04,Training,Coursera,851.12,Cash,1,Eleanor Whitfield,"Vendor said ""non-refundable"""
+CLM-10276,E0004,Linda,Nguyen,Operations,Austin,TX,78701,2025-10-08,2025-10-27,2025-11-03,Airfare,United Airlines,792.20,Corporate Card,1,Walter Brzezinski,Receipt attached See also prior claim
+CLM-10277,E0009,William,Jones,Marketing,Newark,NJ,07102,2025-10-18,2025-10-29,2025-11-02,,Marriott,1065.37,Personal Card,1,Gabriela Montoya,
+CLM-10278,E0033,Renée,Johnson,Sales,Boston,MA,02108,2025-10-23,2025-10-31,2025-11-13,Ground Transportation,Lyft,161.44,Corporate Card,1,Tamika Robinson,Receipt missing
+CLM-10279,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2025-10-25,2025-11-01,2025-11-16,Airfare,Delta Air Lines,903.44,Corporate Card,1,Eleanor Whitfield,"Vendor said ""non-refundable"""
+CLM-10280,E0054,Ingrid,O'Brien,Information Technology,Newark,NJ,07102,2025-10-14,2025-11-03,2025-11-17,Office Supplies,Costco,324.20,Corporate Card,1,Sandeep Krishnan,
+CLM-10281,E0027,Stephen,Gallagher,Marketing,Denver,CO,80202,2025-11-03,2025-11-05,2025-11-14,Ground Transportation,Uber,39.23,Corporate Card,1,Gabriela Montoya,Split with marketing budget
+CLM-10282,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-11-01,2025-11-06,2025-11-11,Meals,The Cheesecake Factory,65.77,Personal Card,1,Tamika Robinson,Client visit
+CLM-10283,E0024,Aisha,Brown,Operations,Seattle,WA,98104,2025-10-30,2025-11-06,2025-11-17,,Southwest Airlines,782.15,Corporate Card,1,Walter Brzezinski,Per diem exceeded - manager OK'd
+CLM-10284,E0060,Bianca,Rodriguez,Information Technology,Austin,TX,78701,2025-10-31,2025-11-07,2025-11-20,Training,Coursera,1644.07,ACH Reimbursement,1,Sandeep Krishnan,Receipt attached
+CLM-10285,E0002,Maria,Williams,Sales,Newark,NJ,07102,2025-10-25,2025-11-09,2025-11-19,Software,Zoom,751.62,Corporate Card,1,Tamika Robinson,Receipt attached See also prior claim
+CLM-10286,E0001,James,Petrov,Marketing,Portland,OR,97204,2025-11-07,2025-11-14,2025-11-16,Client Entertainment,Ticketmaster,120.16,Corporate Card,1,Gabriela Montoya,Receipt attached
+CLM-10287,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2025-11-07,2025-11-14,2025-11-18,Meals,Panera Bread,,Corporate Card,1,Walter Brzezinski,
+CLM-10288,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2025-11-16,2025-11-17,2025-11-29,Ground Transportation,Hertz,308.99,Corporate Card,1,Tamika Robinson,Client visit
+CLM-10289,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2025-11-15,2025-11-17,2025-12-02,Client Entertainment,Ruth's Chris Steak House,216.81,Corporate Card,1,Tamika Robinson,Receipt missing
+CLM-10290,E0057,Rahul,MacDonald,Human Resources,Portland,OR,97204,2025-10-29,2025-11-18,2025-11-25,Ground Transportation,Hertz,282.93,Corporate Card,1,Marcus Oyelaran,Taxi to/from airport
+CLM-10291,E0017,Daniel,Hall,Sales,Boston,MA,02108,2025-11-02,2025-11-20,,Software,Zoom,978.51,Personal Card,0,,
+CLM-10292,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2025-11-18,2025-11-20,,Airfare,Alaska Airlines,295.91,Cash,0,,
+CLM-10293,E0018,Nancy,Stuart,Finance,Denver,CO,80202,2025-11-17,2025-11-22,2025-12-04,Training,LinkedIn Learning,1961.83,Corporate Card,1,Eleanor Whitfield,
+CLM-10294,E0036,Fatima,McDonald,Sales,Seattle,WA,98104,2025-11-07,2025-11-22,2025-11-27,Software,Adobe,961.21,ACH Reimbursement,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10295,E0050,Yuki,Anderson,Finance,Boston,MA,02108,2025-11-16,2025-11-22,,Client Entertainment,Topgolf,636.81,Corporate Card,0,,Taxi to/from airport
+CLM-10296,E0014,Jessica,Nielsen,Finance,Portland,OR,97204,2025-11-10,2025-11-24,2025-11-30,Training,Udemy,456.28,Cash,1,Eleanor Whitfield,
+CLM-10297,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2025-11-22,2025-11-24,2025-11-26,Software,Atlassian,33.38,Corporate Card,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10298,E0056,Chloe,Volkov,Sales,Newark,NJ,07102,2025-11-11,2025-11-26,2025-12-10,Client Entertainment,The Capital Grille,211.46,Cash,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10299,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2025-11-10,2025-11-26,2025-12-03,Software,Adobe,742.30,Personal Card,1,Tamika Robinson,
+CLM-10300,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2025-11-06,2025-11-26,2025-11-30,Airfare,Delta Air Lines,726.20,Cash,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10301,E0021,Anthony,Ramírez,Finance,Austin,TX,78701,2025-11-24,2025-11-26,2025-11-27,Client Entertainment,Ticketmaster,376.46,Corporate Card,1,Eleanor Whitfield,Receipt attached
+CLM-10302,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,2025-11-19,2025-11-27,2025-12-03,Lodging,Holiday Inn Express,1175.58,Personal Card,1,Sandeep Krishnan,Resubmitted
+CLM-10303,E0009,William,Jones,Marketing,Newark,NJ,07102,2025-11-16,2025-11-27,2025-12-04,Office Supplies,Staples,345.45,Corporate Card,1,Gabriela Montoya,Client visit
+CLM-10304,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2025-11-10,2025-11-28,2025-11-29,Training,Udemy,1695.38,Corporate Card,1,Gabriela Montoya,
+CLM-10305,E0020,Priya,Phillips,Marketing,Newark,NJ,07102,2025-11-18,2025-11-29,2025-11-30,Airfare,Alaska Airlines,439.18,Corporate Card,1,Gabriela Montoya,
+CLM-10306,E0018,Nancy,Stuart,Finance,Denver,CO,80202,2025-11-14,2025-11-29,,Meals,Chipotle,91.31,,0,,Annual license renewal
+CLM-10307,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2025-11-18,2025-11-29,,Software,Microsoft,235.35,Corporate Card,0,,Taxi to/from airport
+CLM-10308,E0047,Philip,Read,Sales,Denver,CO,80202,2025-11-17,2025-12-04,2025-12-12,Training,Udemy,173.34,Personal Card,1,Tamika Robinson,Receipt attached
+CLM-10309,E0030,Hannah,Fitzgerald,Marketing,Austin,TX,78701,2025-11-29,2025-12-05,2025-12-14,Office Supplies,Amazon,87.63,Corporate Card,1,Gabriela Montoya,Taxi to/from airport
+CLM-10310,E0025,Brian,Al-Sayed,Sales,Austin,TX,78701,2025-12-05,2025-12-06,2025-12-19,Airfare,United Airlines,491.74,ACH Reimbursement,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10311,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2025-12-04,2025-12-06,2025-12-16,Software,Adobe,1134.27,Personal Card,1,Sandeep Krishnan,
+CLM-10312,E0044,Alison,St. James,Finance,Newark,NJ,07102,2025-11-16,2025-12-06,2025-12-08,Office Supplies,Office Depot,183.80,Personal Card,1,Eleanor Whitfield,
+CLM-10313,E0013,Thomas,Gupta,Human Resources,Austin,TX,78701,2025-11-23,2025-12-08,2025-12-23,Meals,Panera Bread,69.60,Corporate Card,1,Marcus Oyelaran,Per diem exceeded - manager OK'd
+CLM-10314,E0047,Philip,Read,Sales,Denver,CO,80202,,2025-12-08,2025-12-15,Ground Transportation,Enterprise Rent-A-Car,31.34,Personal Card,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10315,E0054,Ingrid,O'Brien,Information Technology,Newark,NJ,07102,2025-11-20,2025-12-08,2025-12-22,Lodging,Marriott,544.29,Corporate Card,1,Sandeep Krishnan,
+CLM-10316,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2025-12-06,2025-12-09,,Meals,Panera Bread,6.99,Corporate Card,0,,
+CLM-10317,E0007,David,Lee,Marketing,Seattle,WA,98104,2025-12-05,2025-12-16,2025-12-29,Software,Adobe,738.66,Personal Card,1,Gabriela Montoya,"Vendor said ""non-refundable"""
+CLM-10318,E0060,Bianca,Rodriguez,Information Technology,Austin,TX,78701,2025-12-02,2025-12-18,2025-12-21,Lodging,Hilton,1193.65,Corporate Card,1,Sandeep Krishnan,Receipt missing
+CLM-10319,E0005,Michael,Walker,Sales,Boston,MA,02108,2025-12-09,2025-12-19,2026-01-02,Airfare,Alaska Airlines,870.53,ACH Reimbursement,1,Tamika Robinson,Resubmitted
+CLM-10320,E0020,Priya,Phillips,Marketing,Newark,NJ,07102,2025-12-09,2025-12-21,2025-12-23,Office Supplies,Amazon,372.59,Personal Card,1,Gabriela Montoya,
+CLM-10321,E0020,Priya,Phillips,Marketing,Newark,NJ,07102,,2025-12-22,,Airfare,Alaska Airlines,,Personal Card,0,,Receipt attached
+CLM-10322,E0020,Priya,Phillips,Marketing,Newark,NJ,07102,2025-12-19,2025-12-23,2026-01-01,Ground Transportation,Lyft,237.42,ACH Reimbursement,1,Gabriela Montoya,
+CLM-10323,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-12-07,2025-12-23,2026-01-01,,Becker Professional Education,2123.84,Personal Card,1,Eleanor Whitfield,
+CLM-10324,E0040,Kristin,Reid,Sales,Portland,OR,97204,2025-12-22,2025-12-28,2026-01-02,Ground Transportation,Enterprise Rent-A-Car,210.04,Corporate Card,1,Tamika Robinson,See email from 3/14
+CLM-10325,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2025-12-23,2025-12-28,2026-01-11,Software,Microsoft,822.44,Cash,1,Sandeep Krishnan,See email from 3/14
+CLM-10326,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2025-12-12,2025-12-28,2026-01-02,Training,Becker Professional Education,384.11,Cash,1,Marcus Oyelaran,"Vendor said ""non-refundable"""
+CLM-10327,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2025-12-17,2025-12-28,2026-01-07,Software,Adobe,436.03,Personal Card,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10328,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2025-12-14,2025-12-29,2026-01-01,Office Supplies,Office Depot,69.80,Personal Card,1,Sandeep Krishnan,"Vendor said ""non-refundable"""
+CLM-10329,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2025-12-29,2025-12-30,2026-01-01,Airfare,Southwest Airlines,885.98,Cash,1,Walter Brzezinski,"Team lunch, 6 attendees"
+CLM-10330,E0048,Teresa,Davis,Sales,Portland,OR,97204,2025-12-16,2025-12-31,,Lodging,Marriott,1085.00,ACH Reimbursement,1,Tamika Robinson,
+CLM-10331,E0014,Jessica,Nielsen,Finance,Portland,OR,97204,2025-12-30,2025-12-31,,Airfare,United Airlines,,Corporate Card,0,,
+CLM-10332,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2025-12-30,2026-01-02,2026-01-11,Office Supplies,Staples,254.86,Corporate Card,1,Sandeep Krishnan,
+CLM-10333,E0024,Aisha,Brown,Operations,Seattle,WA,98104,2025-12-28,2026-01-04,2026-01-11,Training,Udemy,1268.55,ACH Reimbursement,1,Walter Brzezinski,"Team lunch, 6 attendees"
+CLM-10334,E0053,Luis,Stewart,Sales,Austin,TX,78701,2025-12-28,2026-01-04,2026-01-06,Office Supplies,Amazon,345.59,Personal Card,1,Tamika Robinson,Annual license renewal
+CLM-10335,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-12-28,2026-01-05,2026-01-09,Airfare,United Airlines,,Corporate Card,1,Eleanor Whitfield,"Vendor said ""non-refundable"""
+CLM-10336,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2026-01-02,2026-01-07,2026-01-17,Office Supplies,Office Depot,214.79,ACH Reimbursement,1,Eleanor Whitfield,
+CLM-10337,E0033,Renée,Johnson,Sales,Boston,MA,02108,2025-12-28,2026-01-11,,Airfare,United Airlines,536.10,Corporate Card,0,,
+CLM-10338,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2026-01-12,2026-01-13,,Office Supplies,Office Depot,205.11,Corporate Card,0,,
+CLM-10339,E0002,Maria,Williams,Sales,Newark,NJ,07102,2026-01-03,2026-01-15,2026-01-20,Client Entertainment,The Capital Grille,,Corporate Card,1,Tamika Robinson,Split with marketing budget
+CLM-10340,E0057,Rahul,MacDonald,Human Resources,Portland,OR,97204,2026-01-02,2026-01-16,2026-01-28,Meals,Panera Bread,58.53,Corporate Card,1,Marcus Oyelaran,See email from 3/14
+CLM-10341,E0015,Charles,Chen,Information Technology,Portland,OR,97204,2026-01-15,2026-01-16,2026-01-23,Office Supplies,Amazon,102.81,Personal Card,1,Sandeep Krishnan,
+CLM-10342,E0007,David,Lee,Marketing,Seattle,WA,98104,2026-01-10,2026-01-16,,Software,Microsoft,742.85,Corporate Card,1,Gabriela Montoya,
+CLM-10343,E0003,Robert,Miller,Finance,Newark,NJ,07102,2026-01-03,2026-01-17,2026-01-20,Training,Udemy,1518.97,Cash,1,Eleanor Whitfield,Receipt attached
+CLM-10344,E0015,Charles,Chen,Information Technology,Portland,OR,97204,2026-01-01,2026-01-19,2026-02-02,Office Supplies,Amazon,125.19,Corporate Card,1,Sandeep Krishnan,
+CLM-10345,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2025-12-30,2026-01-19,2026-01-21,Client Entertainment,Ruth's Chris Steak House,325.27,Corporate Card,1,Eleanor Whitfield,
+CLM-10346,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2026-01-07,2026-01-20,,Client Entertainment,Ruth's Chris Steak House,592.65,Cash,0,,"Vendor said ""non-refundable"""
+CLM-10347,E0013,Thomas,Gupta,Human Resources,Austin,TX,78701,2026-01-07,2026-01-21,2026-01-30,,United Airlines,234.37,Personal Card,1,Marcus Oyelaran,Receipt missing
+CLM-10348,E0027,Stephen,Gallagher,Marketing,Denver,CO,80202,2026-01-07,2026-01-21,2026-01-24,Ground Transportation,Lyft,354.13,Personal Card,1,Gabriela Montoya,Annual license renewal
+CLM-10349,E0048,Teresa,Davis,Sales,Portland,OR,97204,2026-01-11,2026-01-24,,Client Entertainment,The Capital Grille,90.74,Corporate Card,0,,See email from 3/14
+CLM-10350,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2026-01-11,2026-01-26,2026-02-02,Ground Transportation,Hertz,273.18,Personal Card,1,Gabriela Montoya,Taxi to/from airport
+CLM-10351,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2026-01-26,2026-01-27,,Training,LinkedIn Learning,621.95,Corporate Card,1,Gabriela Montoya,Receipt attached
+CLM-10352,E0003,Robert,Miller,Finance,Newark,NJ,07102,2026-01-11,2026-01-27,2026-02-01,Office Supplies,Staples,360.94,Personal Card,1,Eleanor Whitfield,"Vendor said ""non-refundable"""
+CLM-10353,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2026-01-12,2026-01-27,2026-02-02,Meals,Panera Bread,62.90,ACH Reimbursement,1,Gabriela Montoya,Client visit
+CLM-10354,E0025,Brian,Al-Sayed,Sales,Austin,TX,78701,2026-01-13,2026-01-29,2026-02-03,Meals,Starbucks,,Cash,1,Tamika Robinson,
+CLM-10355,E0016,Karen,Andersen,Sales,Austin,TX,78701,,2026-01-29,,Office Supplies,Amazon,143.86,Corporate Card,0,,Resubmitted
+CLM-10356,E0030,Hannah,Fitzgerald,Marketing,Austin,TX,78701,2026-01-09,2026-01-29,,Lodging,Hyatt Regency,266.37,Corporate Card,0,,See email from 3/14
+CLM-10357,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2026-01-19,2026-02-01,2026-02-06,,Lyft,368.03,Cash,1,Eleanor Whitfield,Client visit
+CLM-10358,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,2026-01-31,2026-02-03,,Ground Transportation,Lyft,262.95,Corporate Card,0,,Receipt missing
+CLM-10359,E0014,Jessica,Nielsen,Finance,Portland,OR,97204,2026-01-30,2026-02-04,2026-02-07,Training,Udemy,115.47,Personal Card,1,Eleanor Whitfield,Split with marketing budget
+CLM-10360,E0025,Brian,Al-Sayed,Sales,Austin,TX,78701,2026-01-22,2026-02-07,2026-02-19,Software,Adobe,479.84,Corporate Card,1,Tamika Robinson,Resubmitted
+CLM-10361,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2026-01-21,2026-02-07,2026-02-11,Lodging,Hyatt Regency,,Corporate Card,1,Marcus Oyelaran,Annual license renewal
+CLM-10362,E0002,Maria,Williams,Sales,Newark,NJ,07102,2026-02-01,2026-02-08,,Office Supplies,Office Depot,29.70,Corporate Card,0,,"Team lunch, 6 attendees"
+CLM-10363,E0022,Mei,Kim,Operations,Austin,TX,78701,2026-01-31,2026-02-08,2026-02-11,Training,Coursera,1554.19,Personal Card,1,Walter Brzezinski,
+CLM-10364,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2026-02-01,2026-02-11,2026-02-23,Software,Adobe,935.32,Corporate Card,1,Gabriela Montoya,"Team lunch, 6 attendees"
+CLM-10365,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2026-01-24,2026-02-12,2026-02-27,Ground Transportation,Lyft,59.35,Corporate Card,1,Gabriela Montoya,Annual license renewal
+CLM-10366,E0009,William,Jones,Marketing,Newark,NJ,07102,2026-01-31,2026-02-12,2026-02-14,Training,Udemy,1078.74,Personal Card,1,Gabriela Montoya,
+CLM-10367,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2026-01-29,2026-02-13,2026-02-15,Airfare,Alaska Airlines,694.42,Corporate Card,1,Eleanor Whitfield,Receipt attached
+CLM-10368,E0020,Priya,Phillips,Marketing,Newark,NJ,07102,2026-02-09,2026-02-13,2026-02-24,Airfare,Southwest Airlines,554.36,Personal Card,1,Gabriela Montoya,
+CLM-10369,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2026-01-28,2026-02-14,2026-03-01,Airfare,Alaska Airlines,,Corporate Card,1,Gabriela Montoya,
+CLM-10370,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,2026-01-31,2026-02-14,2026-02-15,Office Supplies,Costco,123.74,ACH Reimbursement,1,Eleanor Whitfield,Q-end close travel
+CLM-10371,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2026-01-26,2026-02-14,2026-02-22,Training,Coursera,,Corporate Card,1,Gabriela Montoya,
+CLM-10372,E0017,Daniel,Hall,Sales,Boston,MA,02108,2026-02-02,2026-02-14,2026-02-22,Training,LinkedIn Learning,1203.45,Cash,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10373,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2026-02-03,2026-02-15,2026-02-17,Meals,Panera Bread,115.10,Personal Card,1,Tamika Robinson,See email from 3/14
+CLM-10374,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2026-02-08,2026-02-15,2026-03-01,Lodging,Holiday Inn Express,662.90,Corporate Card,1,Gabriela Montoya,
+CLM-10375,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,2026-02-04,2026-02-16,2026-02-18,Ground Transportation,Enterprise Rent-A-Car,307.66,Personal Card,1,Sandeep Krishnan,Split with marketing budget
+CLM-10376,E0009,William,Jones,Marketing,Newark,NJ,07102,2026-02-08,2026-02-16,2026-02-24,Lodging,Hilton,1275.00,Personal Card,1,Gabriela Montoya,
+CLM-10377,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2026-02-09,2026-02-17,2026-02-22,Lodging,Hyatt Regency,-1348.17,Corporate Card,1,Tamika Robinson,"Team lunch, 6 attendees"
+CLM-10378,E0048,Teresa,Davis,Sales,Portland,OR,97204,2026-02-01,2026-02-19,2026-02-21,Software,Adobe,555.93,Corporate Card,1,Tamika Robinson,
+CLM-10379,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2026-02-02,2026-02-19,2026-02-26,Ground Transportation,Lyft,297.97,Personal Card,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10380,E0053,Luis,Stewart,Sales,Austin,TX,78701,,2026-02-19,,Airfare,Alaska Airlines,481.06,Personal Card,0,,Resubmitted
+CLM-10381,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2026-02-08,2026-02-21,2026-03-06,Airfare,United Airlines,212.60,ACH Reimbursement,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10382,E0050,Yuki,Anderson,Finance,Boston,MA,02108,2026-02-04,2026-02-23,,Meals,The Cheesecake Factory,6.53,ACH Reimbursement,0,,
+CLM-10383,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,,2026-02-23,,Lodging,Hyatt Regency,440.90,Corporate Card,0,,Client visit
+CLM-10384,E0002,Maria,Williams,Sales,Newark,NJ,07102,2026-02-14,2026-02-25,2026-02-28,Training,LinkedIn Learning,,Corporate Card,1,Tamika Robinson,Q-end close travel
+CLM-10385,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2026-02-07,2026-02-25,2026-03-07,Client Entertainment,The Capital Grille,207.28,Corporate Card,1,Marcus Oyelaran,Split with marketing budget
+CLM-10386,E0005,Michael,Walker,Sales,Boston,MA,02108,2026-02-20,2026-02-25,2026-02-27,Client Entertainment,Topgolf,310.89,Personal Card,1,Tamika Robinson,
+CLM-10387,E0029,Andrew,Van Der Berg,Sales,Newark,NJ,07102,2026-02-21,2026-02-26,2026-03-13,Software,Atlassian,914.86,Corporate Card,1,Tamika Robinson,Taxi to/from airport
+CLM-10388,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2026-02-08,2026-02-27,,Training,Becker Professional Education,1855.86,Personal Card,0,,Resubmitted
+CLM-10389,E0036,Fatima,McDonald,Sales,Seattle,WA,98104,2026-02-22,2026-02-28,2026-03-04,Meals,Starbucks,18.94,ACH Reimbursement,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10390,E0033,Renée,Johnson,Sales,Boston,MA,02108,2026-02-18,2026-03-01,2026-03-07,Meals,The Cheesecake Factory,,Corporate Card,1,Tamika Robinson,
+CLM-10391,E0004,Linda,Nguyen,Operations,Austin,TX,78701,2026-02-19,2026-03-02,2026-03-14,Airfare,United Airlines,516.48,Corporate Card,1,Walter Brzezinski,
+CLM-10392,E0040,Kristin,Reid,Sales,Portland,OR,97204,2026-02-24,2026-03-06,2026-03-08,Client Entertainment,Topgolf,68.84,Corporate Card,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10393,E0044,Alison,St. James,Finance,Newark,NJ,07102,2026-03-03,2026-03-07,2026-03-22,Airfare,Alaska Airlines,545.24,Personal Card,1,Eleanor Whitfield,
+CLM-10394,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2026-03-06,2026-03-08,2026-03-23,Software,Atlassian,917.45,,1,Gabriela Montoya,
+CLM-10395,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,2026-02-20,2026-03-09,2026-03-17,Meals,Chipotle,68.05,Cash,1,Eleanor Whitfield,Client visit
+CLM-10396,E0017,Daniel,Hall,Sales,Boston,MA,02108,2026-02-24,2026-03-10,2026-03-21,Training,Coursera,254.93,Personal Card,1,Tamika Robinson,
+CLM-10397,E0027,Stephen,Gallagher,Marketing,Denver,CO,80202,2026-03-07,2026-03-14,2026-03-27,Airfare,Alaska Airlines,769.44,Cash,1,Gabriela Montoya,Resubmitted
+CLM-10398,E0006,Patricia,Dubois,Marketing,Portland,OR,97204,2026-02-26,2026-03-14,2026-03-18,Client Entertainment,Topgolf,421.00,Personal Card,1,Gabriela Montoya,Per diem exceeded - manager OK'd
+CLM-10399,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-03-08,2026-03-15,2026-03-16,Software,Adobe,1037.03,Corporate Card,1,Walter Brzezinski,Split with marketing budget
+CLM-10400,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2026-03-10,2026-03-15,,Airfare,Delta Air Lines,835.99,Corporate Card,0,,"Vendor said ""non-refundable"""
+CLM-10401,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2026-03-07,2026-03-16,2026-03-28,Meals,The Cheesecake Factory,134.07,ACH Reimbursement,1,Gabriela Montoya,
+CLM-10402,E0048,Teresa,Davis,Sales,Portland,OR,97204,2026-03-15,2026-03-18,2026-03-28,Lodging,Marriott,905.63,Corporate Card,1,Tamika Robinson,Taxi to/from airport
+CLM-10403,E0020,Priya,Phillips,Marketing,Newark,NJ,07102,2026-03-12,2026-03-19,2026-03-24,Office Supplies,Office Depot,209.55,Cash,1,Gabriela Montoya,"Vendor said ""non-refundable"""
+CLM-10404,E0043,Stephan,Cohen,Sales,Denver,CO,80202,2026-03-17,2026-03-21,2026-03-23,Software,Atlassian,33.91,Corporate Card,1,Tamika Robinson,
+CLM-10405,E0005,Michael,Walker,Sales,Boston,MA,02108,2026-03-13,2026-03-22,,Software,Atlassian,177.07,Corporate Card,0,,See email from 3/14
+CLM-10406,E0038,Catherine,Hernandez,Finance,Portland,OR,97204,2026-03-06,2026-03-24,2026-03-26,Office Supplies,Costco,307.81,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10407,E0055,Dmitri,Wong,Human Resources,Portland,OR,97204,2026-03-08,2026-03-24,2026-04-06,Airfare,Delta Air Lines,904.59,Corporate Card,1,Marcus Oyelaran,Receipt attached
+CLM-10408,E0030,Hannah,Fitzgerald,Marketing,Austin,TX,78701,2026-03-18,2026-03-24,,Client Entertainment,The Capital Grille,683.13,Corporate Card,0,,
+CLM-10409,E0020,Priya,Phillips,Marketing,Newark,NJ,07102,2026-03-22,2026-03-24,,Airfare,Alaska Airlines,417.16,Corporate Card,1,Gabriela Montoya,
+CLM-10410,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2026-03-11,2026-03-30,2026-04-11,Client Entertainment,Ruth's Chris Steak House,684.68,Personal Card,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10411,E0014,Jessica,Nielsen,Finance,Portland,OR,97204,2026-03-12,2026-03-30,2026-04-12,Airfare,Southwest Airlines,786.30,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10412,E0040,Kristin,Reid,Sales,Portland,OR,97204,2026-03-26,2026-03-30,2026-03-31,Ground Transportation,Enterprise Rent-A-Car,377.75,Personal Card,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10413,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2026-03-13,2026-03-31,2026-04-08,Software,Adobe,860.37,Corporate Card,1,Eleanor Whitfield,Annual license renewal
+CLM-10414,E0060,Bianca,Rodriguez,Information Technology,Austin,TX,78701,2026-03-19,2026-04-01,2026-04-11,Office Supplies,Costco,351.06,Personal Card,1,Sandeep Krishnan,"Conference registration, includes workshop"
+CLM-10415,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2026-03-27,2026-04-02,2026-04-11,Ground Transportation,Uber,129.51,Corporate Card,1,Eleanor Whitfield,See email from 3/14
+CLM-10416,E0047,Philip,Read,Sales,Denver,CO,80202,2026-03-26,2026-04-05,2026-04-10,Office Supplies,Costco,349.77,ACH Reimbursement,1,Tamika Robinson,Receipt missing
+CLM-10417,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2026-03-29,2026-04-06,,Lodging,Holiday Inn Express,135.98,Corporate Card,0,,See email from 3/14
+CLM-10418,E0036,Fatima,McDonald,Sales,Seattle,WA,98104,2026-03-23,2026-04-07,2026-04-12,Training,Coursera,1017.21,Personal Card,1,Tamika Robinson,Q-end close travel
+CLM-10419,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2026-04-05,2026-04-10,2026-04-19,Airfare,United Airlines,803.96,ACH Reimbursement,1,Eleanor Whitfield,Split with marketing budget
+CLM-10420,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2026-03-29,2026-04-10,2026-04-24,Meals,Panera Bread,62.86,Cash,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10421,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-04-08,2026-04-10,,Meals,Panera Bread,118.10,Corporate Card,0,,
+CLM-10422,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2026-03-24,2026-04-11,2026-04-23,Client Entertainment,Ticketmaster,639.20,Cash,1,Sandeep Krishnan,Client visit
+CLM-10423,E0002,Maria,Williams,Sales,Newark,NJ,07102,2026-03-28,2026-04-14,2026-04-26,Airfare,Southwest Airlines,523.65,Corporate Card,1,Tamika Robinson,Q-end close travel
+CLM-10424,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2026-04-14,2026-04-15,2026-04-30,Software,Atlassian,833.10,Personal Card,1,Tamika Robinson,"Team lunch, 6 attendees"
+CLM-10425,E0053,Luis,Stewart,Sales,Austin,TX,78701,2026-03-30,2026-04-18,2026-05-03,Meals,Panera Bread,139.08,Personal Card,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10426,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2026-04-16,2026-04-18,2026-04-27,Client Entertainment,Topgolf,583.91,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10427,E0054,Ingrid,O'Brien,Information Technology,Newark,NJ,07102,2026-04-18,2026-04-19,2026-04-23,Airfare,Southwest Airlines,-331.15,Cash,1,Sandeep Krishnan,See email from 3/14
+CLM-10428,E0040,Kristin,Reid,Sales,Portland,OR,97204,2026-04-14,2026-04-21,2026-04-26,Lodging,Hilton,1134.06,Corporate Card,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10429,E0004,Linda,Nguyen,Operations,Austin,TX,78701,2026-04-19,2026-04-22,,Office Supplies,Amazon,52.68,ACH Reimbursement,0,,See email from 3/14
+CLM-10430,E0002,Maria,Williams,Sales,Newark,NJ,07102,2026-04-15,2026-04-22,2026-04-29,Lodging,,982.51,Personal Card,1,Tamika Robinson,See email from 3/14
+CLM-10431,E0003,Robert,Miller,Finance,Newark,NJ,07102,2026-04-17,2026-04-25,2026-04-27,Lodging,Holiday Inn Express,1082.97,ACH Reimbursement,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10432,E0004,Linda,Nguyen,Operations,Austin,TX,78701,2026-04-10,2026-04-25,2026-04-26,Ground Transportation,Hertz,256.01,Corporate Card,1,Walter Brzezinski,Receipt missing
+CLM-10433,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2026-04-09,2026-04-26,2026-05-11,Software,Adobe,643.24,Corporate Card,1,Gabriela Montoya,
+CLM-10434,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2026-04-11,2026-04-27,2026-05-10,Airfare,Alaska Airlines,,Corporate Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10435,E0036,Fatima,McDonald,Sales,Seattle,WA,98104,,2026-04-29,2026-05-14,Training,Udemy,193.17,Personal Card,1,Tamika Robinson,Client visit
+CLM-10436,E0033,Renée,Johnson,Sales,Boston,MA,02108,2026-04-23,2026-04-29,2026-05-09,Meals,Starbucks,92.91,Personal Card,1,Tamika Robinson,Resubmitted
+CLM-10437,E0033,Renée,Johnson,Sales,Boston,MA,02108,2026-05-01,2026-05-03,2026-05-16,Meals,The Cheesecake Factory,126.75,Corporate Card,1,Tamika Robinson,Receipt attached
+CLM-10438,E0024,Aisha,Brown,Operations,Seattle,WA,98104,2026-04-18,2026-05-04,,Client Entertainment,Ruth's Chris Steak House,384.44,Personal Card,0,,
+CLM-10439,E0001,James,Petrov,Marketing,Portland,OR,97204,2026-04-22,2026-05-04,2026-05-17,Client Entertainment,The Capital Grille,537.11,Corporate Card,1,Gabriela Montoya,
+CLM-10440,E0004,Linda,Nguyen,Operations,Austin,TX,78701,2026-04-17,,2026-05-15,Training,Udemy,1467.84,Corporate Card,1,Walter Brzezinski,Q-end close travel
+CLM-10441,E0018,Nancy,Stuart,Finance,Denver,CO,80202,2026-04-26,2026-05-06,2026-05-08,Client Entertainment,The Capital Grille,120.91,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10442,E0024,Aisha,Brown,Operations,Seattle,WA,98104,2026-04-24,2026-05-06,,Office Supplies,Amazon,301.83,Personal Card,0,,Q-end close travel
+CLM-10443,E0039,Jon,Lopez,Marketing,Portland,OR,97204,,2026-05-06,2026-05-09,Lodging,Holiday Inn Express,123.73,Personal Card,1,Gabriela Montoya,Q-end close travel
+CLM-10444,E0040,Kristin,Reid,Sales,Portland,OR,97204,2026-04-23,2026-05-06,2026-05-12,Airfare,Alaska Airlines,373.99,Personal Card,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10445,E0006,Patricia,Dubois,Marketing,Portland,OR,97204,2026-05-03,2026-05-06,2026-05-07,Client Entertainment,The Capital Grille,457.17,Cash,1,Gabriela Montoya,Q-end close travel
+CLM-10446,E0014,Jessica,Nielsen,Finance,Portland,OR,97204,2026-04-28,2026-05-06,2026-05-16,Meals,Chipotle,99.50,Corporate Card,1,Eleanor Whitfield,Q-end close travel
+CLM-10447,E0019,Matthew,Sharma,Operations,Newark,NJ,07102,2026-05-05,2026-05-07,2026-05-19,Software,Zoom,168.13,Corporate Card,1,Walter Brzezinski,Split with marketing budget
+CLM-10448,E0024,Aisha,Brown,Operations,Seattle,WA,98104,2026-04-30,2026-05-07,2026-05-12,Office Supplies,Costco,193.31,Personal Card,1,Walter Brzezinski,
+CLM-10449,E0019,Matthew,Sharma,Operations,Newark,NJ,07102,2026-04-20,2026-05-07,2026-05-19,Airfare,Southwest Airlines,,Corporate Card,1,Walter Brzezinski,Receipt missing
+CLM-10450,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2026-04-26,2026-05-09,2026-05-19,Airfare,Alaska Airlines,732.02,Corporate Card,1,Eleanor Whitfield,"Vendor said ""non-refundable"""
+CLM-10451,E0001,James,Petrov,Marketing,Portland,OR,97204,2026-04-27,2026-05-10,2026-05-22,Software,Adobe,416.70,Personal Card,1,Gabriela Montoya,
+CLM-10452,E0031,José,White,Operations,Portland,OR,97204,2026-04-23,2026-05-10,2026-05-20,Training,Becker Professional Education,888.89,Personal Card,1,Walter Brzezinski,
+CLM-10453,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2026-05-01,2026-05-11,2026-05-25,Airfare,Delta Air Lines,639.12,Corporate Card,1,Gabriela Montoya,Taxi to/from airport
+CLM-10454,E0024,Aisha,Brown,Operations,Seattle,WA,98104,2026-04-27,2026-05-14,2026-05-26,Airfare,United Airlines,843.16,Personal Card,1,Walter Brzezinski,
+CLM-10455,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2026-05-04,2026-05-14,2026-05-16,Client Entertainment,The Capital Grille,61.72,Personal Card,1,Tamika Robinson,See email from 3/14
+CLM-10456,E0022,Mei,Kim,Operations,Austin,TX,78701,2026-05-08,2026-05-17,2026-05-18,Lodging,Marriott,1231.82,Corporate Card,1,Walter Brzezinski,Resubmitted
+CLM-10457,E0040,Kristin,Reid,Sales,Portland,OR,97204,2026-05-13,2026-05-23,2026-06-01,Training,Becker Professional Education,1235.54,Corporate Card,1,Tamika Robinson,Annual license renewal
+CLM-10458,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2026-05-05,2026-05-24,2026-05-25,Ground Transportation,Uber,170.61,Personal Card,1,Walter Brzezinski,Q-end close travel
+CLM-10459,E0060,Bianca,Rodriguez,Information Technology,Austin,TX,78701,2026-05-10,2026-05-24,2026-05-27,Meals,,120.71,Personal Card,1,Sandeep Krishnan,
+CLM-10460,E0033,Renée,Johnson,Sales,Boston,MA,02108,2026-05-13,2026-05-24,2026-05-28,Lodging,Marriott,215.50,Corporate Card,1,Tamika Robinson,Annual license renewal
+CLM-10461,E0047,Philip,Read,Sales,Denver,CO,80202,2026-05-11,2026-05-25,,Software,Adobe,597.00,,0,,See email from 3/14
+CLM-10462,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2026-05-06,2026-05-26,2026-05-29,Software,Microsoft,484.41,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10463,E0018,Nancy,Stuart,Finance,Denver,CO,80202,2026-05-11,2026-05-27,2026-06-08,Training,Udemy,1079.39,Corporate Card,1,Eleanor Whitfield,See email from 3/14
+CLM-10464,E0003,Robert,Miller,Finance,Newark,NJ,07102,2026-05-08,2026-05-28,2026-06-07,Software,Microsoft,608.15,ACH Reimbursement,1,Eleanor Whitfield,Per diem exceeded - manager OK'd
+CLM-10465,E0015,Charles,Chen,Information Technology,Portland,OR,97204,2026-05-20,2026-05-29,2026-05-30,Software,Atlassian,,Personal Card,1,Sandeep Krishnan,Receipt missing
+CLM-10466,E0022,Mei,Kim,Operations,Austin,TX,78701,2026-05-22,2026-05-30,2026-06-03,Ground Transportation,Uber,70.65,,1,Walter Brzezinski,
+CLM-10467,E0057,Rahul,MacDonald,Human Resources,Portland,OR,97204,2026-05-18,2026-05-30,2026-06-12,Meals,The Cheesecake Factory,112.70,Personal Card,1,Marcus Oyelaran,Q-end close travel
+CLM-10468,E0053,Luis,Stewart,Sales,Austin,TX,78701,2026-05-22,2026-05-31,2026-06-14,Software,Zoom,1045.57,ACH Reimbursement,1,Tamika Robinson,Per diem exceeded - manager OK'd
+CLM-10469,E0048,Teresa,Davis,Sales,Portland,OR,97204,2026-05-15,2026-06-01,,Ground Transportation,Lyft,306.25,ACH Reimbursement,0,,Receipt missing
+CLM-10470,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2026-05-25,2026-06-01,2026-06-03,,Ticketmaster,625.44,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10471,E0024,Aisha,Brown,Operations,Seattle,WA,98104,2026-05-20,2026-06-02,2026-06-16,Office Supplies,Staples,41.74,Corporate Card,1,Walter Brzezinski,Q-end close travel
+CLM-10472,E0009,William,Jones,Marketing,Newark,NJ,07102,2026-05-29,2026-06-02,2026-06-13,Meals,Chipotle,131.69,Personal Card,1,Gabriela Montoya,Client visit
+CLM-10473,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2026-05-15,2026-06-03,2026-06-16,Client Entertainment,Topgolf,517.04,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10474,E0044,Alison,St. James,Finance,Newark,NJ,07102,2026-05-24,2026-06-03,2026-06-17,Airfare,Delta Air Lines,483.33,Corporate Card,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10475,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2026-05-22,2026-06-05,2026-06-06,Office Supplies,Costco,133.06,Corporate Card,1,Sandeep Krishnan,Per diem exceeded - manager OK'd
+CLM-10476,E0042,Kathryn,Farouk,Marketing,Denver,CO,80202,2026-05-19,2026-06-06,,Ground Transportation,Uber,218.06,Personal Card,0,,Split with marketing budget
+CLM-10477,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2026-05-29,2026-06-08,,Software,Adobe,240.01,Corporate Card,0,,Split with marketing budget
+CLM-10478,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2026-05-22,2026-06-10,2026-06-15,Training,LinkedIn Learning,195.24,Corporate Card,1,Tamika Robinson,Q-end close travel
+CLM-10479,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,,2026-06-11,2026-06-22,Software,Microsoft,497.98,ACH Reimbursement,1,Tamika Robinson,"Vendor said ""non-refundable"""
+CLM-10480,E0016,Karen,Andersen,Sales,Austin,TX,78701,2026-06-02,2026-06-11,2026-06-17,Office Supplies,Amazon,181.55,Corporate Card,1,Tamika Robinson,Q-end close travel
+CLM-10481,E0047,Philip,Read,Sales,Denver,CO,80202,2026-05-28,2026-06-12,2026-06-13,Software,Microsoft,887.07,Personal Card,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10482,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-05-23,2026-06-12,2026-06-24,Software,Zoom,595.03,,1,Walter Brzezinski,Taxi to/from airport
+CLM-10483,E0005,Michael,Walker,Sales,Boston,MA,02108,2026-06-14,2026-06-15,2026-06-28,Software,Zoom,455.00,Personal Card,1,Tamika Robinson,
+CLM-10484,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,,2026-06-15,2026-06-18,Lodging,Holiday Inn Express,491.60,Corporate Card,1,Sandeep Krishnan,
+CLM-10485,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2026-06-14,2026-06-16,2026-06-23,Office Supplies,Office Depot,257.00,Corporate Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10486,E0030,Hannah,Fitzgerald,Marketing,Austin,TX,78701,2026-06-09,2026-06-17,2026-06-21,Client Entertainment,Ruth's Chris Steak House,182.48,Corporate Card,1,Gabriela Montoya,Resubmitted
+CLM-10487,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2026-06-12,2026-06-18,,Airfare,Delta Air Lines,582.08,Corporate Card,0,,Q-end close travel
+CLM-10488,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,2026-06-01,2026-06-19,2026-06-28,Airfare,United Airlines,444.76,Personal Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10489,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-06-05,2026-06-20,2026-07-01,Airfare,United Airlines,916.87,Corporate Card,1,Walter Brzezinski,"Conference registration, includes workshop"
+CLM-10490,E0014,Jessica,Nielsen,Finance,Portland,OR,97204,2026-06-08,2026-06-20,2026-06-28,Ground Transportation,Lyft,200.94,Corporate Card,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10491,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2026-06-01,2026-06-21,2026-06-28,Training,Becker Professional Education,1330.63,Corporate Card,1,Marcus Oyelaran,"Team lunch, 6 attendees"
+CLM-10492,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2026-06-22,2026-06-23,2026-07-08,Training,LinkedIn Learning,855.85,Corporate Card,1,Eleanor Whitfield,Resubmitted
+CLM-10493,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2026-06-13,2026-06-23,2026-06-28,Ground Transportation,Hertz,58.77,Personal Card,1,Marcus Oyelaran,Receipt attached
+CLM-10494,E0015,Charles,Chen,Information Technology,Portland,OR,97204,2026-06-23,2026-06-24,,Training,Becker Professional Education,1827.87,Personal Card,0,,See email from 3/14
+CLM-10495,E0005,Michael,Walker,Sales,Boston,MA,02108,2026-06-16,2026-06-25,2026-07-04,Airfare,United Airlines,,Corporate Card,1,Tamika Robinson,
+CLM-10496,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2026-06-24,2026-06-26,2026-07-03,Lodging,Marriott,1292.69,Personal Card,1,Eleanor Whitfield,Receipt missing
+CLM-10497,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2026-06-24,2026-06-28,2026-07-07,Airfare,Southwest Airlines,792.74,Corporate Card,1,Eleanor Whitfield,
+CLM-10498,E0029,Andrew,Van Der Berg,Sales,Newark,NJ,07102,2026-06-21,2026-06-29,,Ground Transportation,Enterprise Rent-A-Car,102.33,ACH Reimbursement,0,,Q-end close travel
+CLM-10499,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2026-06-29,2026-06-30,2026-07-03,Meals,Chipotle,134.19,Personal Card,1,Tamika Robinson,Q-end close travel
+CLM-10500,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,2026-06-29,2026-06-30,2026-07-13,Lodging,Holiday Inn Express,758.90,Corporate Card,1,Eleanor Whitfield,Annual license renewal
+CLM-10501,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2026-06-14,2026-07-03,2026-07-06,Ground Transportation,Hertz,376.76,Corporate Card,1,Eleanor Whitfield,Receipt attached
+CLM-10502,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2026-07-03,2026-07-04,,Ground Transportation,Lyft,388.10,Corporate Card,0,,
+CLM-10503,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2026-06-16,2026-07-04,,Ground Transportation,Enterprise Rent-A-Car,52.22,Corporate Card,0,,"Vendor said ""non-refundable"""
+CLM-10504,E0024,Aisha,Brown,Operations,Seattle,WA,98104,2026-06-23,2026-07-04,,Lodging,Hyatt Regency,181.50,,0,,
+CLM-10505,E0021,Anthony,Ramírez,Finance,Austin,TX,78701,2026-06-17,2026-07-04,2026-07-08,Training,Udemy,1703.29,Corporate Card,1,Eleanor Whitfield,Taxi to/from airport
+CLM-10506,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2026-06-17,2026-07-05,2026-07-20,Client Entertainment,Ruth's Chris Steak House,826.18,Personal Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10507,E0053,Luis,Stewart,Sales,Austin,TX,78701,2026-07-04,2026-07-05,2026-07-19,Ground Transportation,Uber,147.71,Corporate Card,1,Tamika Robinson,Q-end close travel
+CLM-10508,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2026-06-26,,2026-07-18,Software,Atlassian,789.06,,1,Sandeep Krishnan,Client visit
+CLM-10509,E0007,David,Lee,Marketing,Seattle,WA,98104,2026-06-29,2026-07-06,2026-07-11,Client Entertainment,Ruth's Chris Steak House,618.87,ACH Reimbursement,1,Gabriela Montoya,
+CLM-10510,E0007,David,Lee,Marketing,Seattle,WA,98104,2026-06-26,2026-07-06,2026-07-17,Airfare,Southwest Airlines,602.98,ACH Reimbursement,1,Gabriela Montoya,Annual license renewal
+CLM-10511,E0016,Karen,Andersen,Sales,Austin,TX,78701,2026-06-18,2026-07-07,2026-07-12,Office Supplies,Staples,29.36,Personal Card,1,Tamika Robinson,
+CLM-10512,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2026-06-27,2026-07-09,2026-07-19,Meals,,102.14,Corporate Card,1,Eleanor Whitfield,
+CLM-10513,E0033,Renée,Johnson,Sales,Boston,MA,02108,2026-06-30,2026-07-10,2026-07-20,Lodging,Hyatt Regency,1031.64,Corporate Card,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10514,E0024,Aisha,Brown,Operations,Seattle,WA,98104,2026-06-30,2026-07-11,,Meals,Starbucks,21.82,ACH Reimbursement,0,,Receipt attached
+CLM-10515,E0012,Susan,Lewis,Finance,Seattle,WA,98104,2026-06-23,2026-07-11,2026-07-22,Ground Transportation,Uber,53.60,Personal Card,1,Eleanor Whitfield,Annual license renewal
+CLM-10516,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2026-07-04,2026-07-13,,Ground Transportation,Enterprise Rent-A-Car,195.67,Corporate Card,0,,
+CLM-10517,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2026-07-05,2026-07-14,2026-07-26,Meals,The Cheesecake Factory,132.86,ACH Reimbursement,1,Eleanor Whitfield,
+CLM-10518,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2026-07-12,2026-07-16,2026-07-24,Training,Becker Professional Education,1571.77,Corporate Card,1,Gabriela Montoya,See email from 3/14
+CLM-10519,E0025,Brian,Al-Sayed,Sales,Austin,TX,78701,2026-07-01,2026-07-17,2026-07-22,Training,Coursera,1487.79,ACH Reimbursement,1,Tamika Robinson,Split with marketing budget
+CLM-10520,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-07-12,2026-07-18,2026-07-28,Software,Microsoft,54.93,Corporate Card,1,Walter Brzezinski,"Conference registration, includes workshop"
+CLM-10521,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2026-07-11,2026-07-20,2026-07-22,Training,Udemy,785.03,Cash,1,Eleanor Whitfield,
+CLM-10522,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2026-07-20,2026-07-24,2026-08-08,Ground Transportation,Hertz,312.06,ACH Reimbursement,1,Eleanor Whitfield,Per diem exceeded - manager OK'd
+CLM-10523,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2026-07-23,2026-07-25,2026-07-26,Training,LinkedIn Learning,2043.98,Corporate Card,1,Marcus Oyelaran,
+CLM-10524,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2026-07-07,2026-07-26,2026-08-08,Ground Transportation,Uber,170.03,ACH Reimbursement,1,Marcus Oyelaran,Split with marketing budget
+CLM-10525,E0017,Daniel,Hall,Sales,Boston,MA,02108,2026-07-11,2026-07-29,2026-08-09,Ground Transportation,Hertz,323.31,Corporate Card,1,Tamika Robinson,
+CLM-10526,E0059,Trevor,Rossi,Human Resources,Boston,MA,02108,2026-07-14,2026-07-29,2026-08-11,Airfare,Alaska Airlines,833.55,Personal Card,1,Marcus Oyelaran,
+CLM-10527,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2026-07-16,2026-07-29,2026-08-07,Meals,Chipotle,124.90,Cash,1,Marcus Oyelaran,Taxi to/from airport
+CLM-10528,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2026-07-19,2026-07-30,,Meals,Panera Bread,92.75,Personal Card,0,,See email from 3/14
+CLM-10529,E0006,Patricia,Dubois,Marketing,Portland,OR,97204,2026-07-20,2026-07-30,2026-08-07,Software,Adobe,936.47,Personal Card,1,Gabriela Montoya,Resubmitted
+CLM-10530,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2026-07-22,2026-07-31,2026-08-01,,Amazon,317.66,Corporate Card,1,Gabriela Montoya,
+CLM-10531,E0003,Robert,Miller,Finance,Newark,NJ,07102,2026-07-27,2026-08-01,2026-08-11,Office Supplies,Staples,46.29,ACH Reimbursement,1,Eleanor Whitfield,Split with marketing budget
+CLM-10532,E0050,Yuki,Anderson,Finance,Boston,MA,02108,2026-07-29,2026-08-01,,Client Entertainment,Topgolf,381.44,Corporate Card,0,,Taxi to/from airport
+CLM-10533,E0014,Jessica,Nielsen,Finance,Portland,OR,97204,2026-07-27,2026-08-03,,Training,Coursera,1026.24,Corporate Card,0,,
+CLM-10534,E0029,Andrew,Van Der Berg,Sales,Newark,NJ,07102,2026-07-29,2026-08-04,2026-08-08,Software,Zoom,945.79,Corporate Card,1,Tamika Robinson,
+CLM-10535,E0036,Fatima,McDonald,Sales,Seattle,WA,98104,2026-08-04,2026-08-07,,Software,Atlassian,642.35,Cash,0,,"Conference registration, includes workshop"
+CLM-10536,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,,2026-08-07,2026-08-20,Office Supplies,Office Depot,23.95,ACH Reimbursement,1,Marcus Oyelaran,Receipt attached
+CLM-10537,E0040,Kristin,Reid,Sales,Portland,OR,97204,2026-08-07,2026-08-08,,Lodging,,176.59,Corporate Card,0,,Resubmitted
+CLM-10538,E0002,Maria,Williams,Sales,Newark,NJ,07102,2026-07-25,2026-08-08,2026-08-09,Client Entertainment,Ruth's Chris Steak House,283.96,Personal Card,1,Tamika Robinson,
+CLM-10539,E0046,Allison,Tanaka,Information Technology,Denver,CO,80202,2026-07-23,2026-08-09,,Lodging,Hyatt Regency,577.89,Personal Card,0,,Taxi to/from airport
+CLM-10540,E0045,Geoffrey,Smith-Jones,Information Technology,Newark,NJ,07102,2026-08-07,2026-08-11,,Software,Zoom,914.02,Cash,0,,
+CLM-10541,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2026-07-25,2026-08-14,2026-08-29,Training,LinkedIn Learning,1948.00,Corporate Card,1,Eleanor Whitfield,
+CLM-10542,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2026-08-01,2026-08-17,2026-08-20,,LinkedIn Learning,1583.45,Corporate Card,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10543,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,2026-07-31,2026-08-17,2026-08-24,Office Supplies,Staples,281.91,Cash,1,Eleanor Whitfield,"Vendor said ""non-refundable"""
+CLM-10544,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-08-06,2026-08-18,2026-08-24,Office Supplies,Office Depot,252.57,ACH Reimbursement,1,Walter Brzezinski,"Conference registration, includes workshop"
+CLM-10545,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2026-08-11,2026-08-18,2026-09-02,Lodging,Holiday Inn Express,656.37,Corporate Card,1,Eleanor Whitfield,"Vendor said ""non-refundable"""
+CLM-10546,E0020,Priya,Phillips,Marketing,Newark,NJ,07102,2026-08-10,2026-08-21,2026-08-29,Training,Becker Professional Education,956.15,Personal Card,1,Gabriela Montoya,Split with marketing budget
+CLM-10547,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2026-08-05,2026-08-21,,Lodging,Hyatt Regency,1103.24,Corporate Card,0,,See email from 3/14
+CLM-10548,E0049,Marcus,Larsen,Finance,Seattle,WA,98104,2026-08-16,2026-08-23,2026-08-25,,The Cheesecake Factory,132.91,Cash,1,Eleanor Whitfield,See email from 3/14
+CLM-10549,E0017,Daniel,Hall,Sales,Boston,MA,02108,2026-08-13,2026-08-23,2026-08-24,Lodging,Hyatt Regency,823.42,Corporate Card,1,Tamika Robinson,
+CLM-10550,E0019,Matthew,Sharma,Operations,Newark,NJ,07102,2026-08-10,2026-08-24,2026-09-04,Office Supplies,Costco,,Personal Card,1,Walter Brzezinski,"Team lunch, 6 attendees"
+CLM-10551,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2026-08-17,2026-08-24,2026-09-06,Client Entertainment,Ruth's Chris Steak House,742.26,,1,Eleanor Whitfield,Q-end close travel
+CLM-10552,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,,2026-08-25,2026-08-30,Ground Transportation,Lyft,238.06,Corporate Card,1,Tamika Robinson,Resubmitted
+CLM-10553,E0006,Patricia,Dubois,Marketing,Portland,OR,97204,2026-08-07,2026-08-25,2026-09-09,Training,Udemy,665.23,Corporate Card,1,Gabriela Montoya,See email from 3/14
+CLM-10554,E0056,Chloe,Volkov,Sales,Newark,NJ,07102,2026-08-10,2026-08-27,2026-09-09,Meals,Panera Bread,-94.74,Corporate Card,1,Tamika Robinson,
+CLM-10555,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-08-12,2026-08-27,2026-09-07,Lodging,Holiday Inn Express,1214.77,Corporate Card,1,Walter Brzezinski,Q-end close travel
+CLM-10556,E0001,James,Petrov,Marketing,Portland,OR,97204,2026-08-11,2026-08-28,2026-09-01,Client Entertainment,Topgolf,564.51,Corporate Card,1,Gabriela Montoya,Receipt attached
+CLM-10557,E0051,Omar,O'Connor,Marketing,Denver,CO,80202,2026-08-19,2026-08-29,2026-09-01,Software,Adobe,136.46,Personal Card,1,Gabriela Montoya,"Vendor said ""non-refundable"""
+CLM-10558,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2026-08-19,2026-08-30,2026-09-09,Meals,The Cheesecake Factory,118.78,Personal Card,1,Gabriela Montoya,"Vendor said ""non-refundable"""
+CLM-10559,E0009,William,Jones,Marketing,Newark,NJ,07102,2026-08-24,2026-08-31,,Lodging,Hyatt Regency,219.95,Personal Card,0,,"Conference registration, includes workshop"
+CLM-10560,E0050,Yuki,Anderson,Finance,Boston,MA,02108,2026-08-30,2026-08-31,,Training,LinkedIn Learning,103.28,ACH Reimbursement,1,Eleanor Whitfield,Annual license renewal
+CLM-10561,E0031,José,White,Operations,Portland,OR,97204,2026-08-15,2026-09-01,2026-09-09,Ground Transportation,,46.83,Personal Card,1,Walter Brzezinski,"Team lunch, 6 attendees"
+CLM-10562,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2026-08-18,2026-09-02,2026-09-15,,Udemy,1636.15,Cash,1,Tamika Robinson,Receipt attached
+CLM-10563,E0035,Nikolai,Clark,Finance,Denver,CO,80202,2026-08-22,2026-09-04,2026-09-16,Ground Transportation,Hertz,316.27,Personal Card,1,Eleanor Whitfield,Receipt missing
+CLM-10564,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2026-08-24,2026-09-04,2026-09-10,Airfare,Delta Air Lines,834.44,Personal Card,1,Eleanor Whitfield,"Team lunch, 6 attendees"
+CLM-10565,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2026-08-17,2026-09-04,2026-09-07,Meals,The Cheesecake Factory,83.89,Personal Card,1,Tamika Robinson,
+CLM-10566,E0032,Zoë,Wilson,Sales,Boston,MA,02108,2026-09-03,2026-09-04,2026-09-16,Office Supplies,Office Depot,138.28,Corporate Card,1,Tamika Robinson,Split with marketing budget
+CLM-10567,E0039,Jon,Lopez,Marketing,Portland,OR,97204,2026-08-15,2026-09-04,,Ground Transportation,Hertz,353.67,Corporate Card,0,,"Conference registration, includes workshop"
+CLM-10568,E0003,Robert,Miller,Finance,Newark,NJ,07102,2026-08-25,2026-09-04,2026-09-08,Ground Transportation,Enterprise Rent-A-Car,416.25,Cash,1,Eleanor Whitfield,
+CLM-10569,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-08-30,2026-09-05,2026-09-10,Meals,Chipotle,132.10,Corporate Card,1,Walter Brzezinski,See email from 3/14
+CLM-10570,E0034,Mary-Anne,Thompson,Sales,Boston,MA,02108,2026-09-05,2026-09-06,2026-09-09,Airfare,Alaska Airlines,428.38,Personal Card,1,Tamika Robinson,Taxi to/from airport
+CLM-10571,E0057,Rahul,MacDonald,Human Resources,Portland,OR,97204,2026-09-06,2026-09-08,2026-09-11,,The Capital Grille,307.05,Corporate Card,1,Marcus Oyelaran,"Team lunch, 6 attendees"
+CLM-10572,E0019,Matthew,Sharma,Operations,Newark,NJ,07102,2026-09-06,2026-09-08,2026-09-17,Ground Transportation,Hertz,255.98,ACH Reimbursement,1,Walter Brzezinski,
+CLM-10573,E0047,Philip,Read,Sales,Denver,CO,80202,2026-08-29,2026-09-09,2026-09-15,Airfare,United Airlines,327.58,Corporate Card,1,Tamika Robinson,Receipt missing
+CLM-10574,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-08-25,2026-09-09,2026-09-18,Training,Becker Professional Education,2052.07,Cash,1,Walter Brzezinski,
+CLM-10575,E0021,Anthony,Ramírez,Finance,Austin,TX,78701,2026-09-09,2026-09-11,2026-09-14,Office Supplies,Amazon,226.22,ACH Reimbursement,1,Eleanor Whitfield,See email from 3/14
+CLM-10576,E0028,Olivia,Müller,Finance,Seattle,WA,98104,2026-08-24,2026-09-11,2026-09-20,Client Entertainment,The Capital Grille,219.23,ACH Reimbursement,1,Eleanor Whitfield,"Vendor said ""non-refundable"""
+CLM-10577,E0023,Kevin,Patel,Operations,Seattle,WA,98104,2026-09-11,2026-09-16,2026-09-27,Training,Coursera,207.86,Corporate Card,1,Walter Brzezinski,Receipt missing
+CLM-10578,E0013,Thomas,Gupta,Human Resources,Austin,TX,78701,2026-09-06,2026-09-17,2026-09-29,Software,Adobe,201.56,Corporate Card,1,Marcus Oyelaran,Annual license renewal
+CLM-10579,E0002,Maria,Williams,Sales,Newark,NJ,07102,2026-08-30,2026-09-17,2026-09-27,Client Entertainment,Ticketmaster,678.18,Corporate Card,1,Tamika Robinson,"Conference registration, includes workshop"
+CLM-10580,E0008,Jennifer,Martinez,Finance,Austin,TX,78701,2026-09-10,2026-09-19,,Meals,Chipotle,14.88,Corporate Card,0,,Receipt attached
+CLM-10581,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-09-18,2026-09-19,2026-09-30,Airfare,United Airlines,727.21,Corporate Card,1,Walter Brzezinski,"Vendor said ""non-refundable"""
+CLM-10582,E0026,Katherine,Garcia,Finance,Newark,NJ,07102,2026-09-02,2026-09-21,,Software,Microsoft,599.19,Corporate Card,0,,
+CLM-10583,E0031,José,White,Operations,Portland,OR,97204,,2026-09-22,2026-10-07,Meals,Panera Bread,136.67,ACH Reimbursement,1,Walter Brzezinski,See email from 3/14
+CLM-10584,E0002,Maria,Williams,Sales,Newark,NJ,07102,2026-09-05,2026-09-23,2026-09-27,Ground Transportation,Enterprise Rent-A-Car,340.67,ACH Reimbursement,1,Tamika Robinson,
+CLM-10585,E0050,Yuki,Anderson,Finance,Boston,MA,02108,2026-09-08,2026-09-25,,Meals,Starbucks,65.39,Corporate Card,1,Eleanor Whitfield,Split with marketing budget
+CLM-10586,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2026-09-05,2026-09-25,2026-10-01,Training,Udemy,367.70,Corporate Card,1,Eleanor Whitfield,Taxi to/from airport
+CLM-10587,E0058,Naomi,Thomson,Marketing,Austin,TX,78701,2026-09-24,2026-09-25,2026-09-27,Lodging,Hyatt Regency,936.54,Corporate Card,1,Gabriela Montoya,See email from 3/14
+CLM-10588,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2026-09-24,2026-09-26,2026-10-03,Software,,558.40,Personal Card,1,Marcus Oyelaran,Receipt attached
+CLM-10589,E0037,Sean,De La Cruz,Sales,Portland,OR,97204,2026-09-14,2026-09-27,2026-10-05,Airfare,,627.15,Corporate Card,1,Tamika Robinson,Split with marketing budget
+CLM-10590,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2026-09-10,2026-09-27,2026-10-09,Ground Transportation,Enterprise Rent-A-Car,280.92,Cash,1,Marcus Oyelaran,
+CLM-10591,E0025,Brian,Al-Sayed,Sales,Austin,TX,78701,2026-09-22,2026-09-29,2026-10-03,,,110.16,Corporate Card,1,Tamika Robinson,
+CLM-10592,E0018,Nancy,Stuart,Finance,Denver,CO,80202,2026-09-28,2026-09-30,,Meals,The Cheesecake Factory,99.18,Personal Card,0,,Receipt attached
+CLM-10593,E0041,Jonathan,Hassan,Finance,Denver,CO,80202,2026-09-13,2026-10-03,2026-10-16,Office Supplies,Costco,113.53,Personal Card,1,Eleanor Whitfield,
+CLM-10594,E0011,Richard,Schwartz,Human Resources,Newark,NJ,07102,2026-09-24,2026-10-04,2026-10-17,Ground Transportation,Enterprise Rent-A-Car,,Cash,1,Marcus Oyelaran,Split with marketing budget
+CLM-10595,E0010,Elizabeth,Johnston,Operations,Denver,CO,80202,2026-09-23,,,Software,Atlassian,464.50,Personal Card,0,,Per diem exceeded - manager OK'd
+CLM-10596,E0002,Maria,Williams,Sales,Newark,NJ,07102,2026-09-19,2026-10-08,2026-10-18,Airfare,United Airlines,674.37,Corporate Card,1,Tamika Robinson,
+CLM-10597,E0052,Siobhan,Harris,Finance,Seattle,WA,98104,2026-09-18,2026-10-08,2026-10-23,Airfare,Alaska Airlines,703.16,Personal Card,1,Eleanor Whitfield,"Conference registration, includes workshop"
+CLM-10598,E0022,Mei,Kim,Operations,Austin,TX,78701,2026-09-19,2026-10-08,,Software,Atlassian,624.18,Personal Card,1,Walter Brzezinski,Per diem exceeded - manager OK'd
+CLM-10599,E0038,Catherine,Hernandez,Finance,Portland,OR,97204,2026-09-20,2026-10-10,2026-10-22,Training,Becker Professional Education,279.67,ACH Reimbursement,1,Eleanor Whitfield,Per diem exceeded - manager OK'd
+CLM-10600,E0022,Mei,Kim,Operations,Austin,TX,78701,,2026-10-11,2026-10-17,Lodging,Hyatt Regency,762.90,Personal Card,1,Walter Brzezinski,See email from 3/14
