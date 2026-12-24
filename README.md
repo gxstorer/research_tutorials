@@ -19,6 +19,10 @@ The folders follow the order of a research project, so you don't need to know an
 
 For the short version of how these steps fit together, read [Start a research project](https://grantxstorer.com/start-research/) on my website.
 
+## Examples from my research
+
+[Examples from my research](examples-from-my-research/) has three tools I built for my own projects: a tablet survey, an experiment in a spreadsheet, and a satellite map of forest change.
+
 ## Download the examples
 
 Click the green **Code** button at the top of this page, then **Download ZIP**. You don't need a GitHub account.
@@ -42,4 +46,4 @@ You can use, change, and share anything here, including for teaching, as long as
 
 To credit the guides, you can write: "Research Tutorials by Grant X. Storer, licensed under CC BY 4.0", with a link to this page.
 
-The car dataset comes with Stata, and the programs shown in the screenshots belong to their owners, so my licenses don't cover those.
+The car dataset comes with Stata, and the programs shown in the screenshots belong to their owners, so my licenses don't cover those. The [forest change script](examples-from-my-research/forest-change-map/) is adapted from a textbook, so it is under CC BY 4.0 instead of MIT, and you should credit the authors listed there too.
