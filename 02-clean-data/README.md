@@ -4,7 +4,7 @@ Almost every dataset has mistakes in it: typos, duplicates, missing values, or n
 
 ## Files
 
-You can do this step in Stata or R. Both versions use the same data and end with the same results. If you already know Stata but haven't used it in a while, go to the [data cleaning refresher](refresher/) instead.
+You can do this step in Stata or R. Both versions use the same data and end with the same results. If you already know Stata or R but haven't used it in a while, go to the [data cleaning refresher](refresher/) instead.
 
 | In the [`stata`](stata/) folder | In the [`r`](r/) folder | What it is |
 |---|---|---|
@@ -64,6 +64,6 @@ Write your own script that finds each one and fixes what can be fixed. Then comp
 
 ## When you want a harder one
 
-The [data cleaning refresher](refresher/) uses a much messier dataset, and covers nearly every cleaning command I use in my own research. It's only in Stata for now.
+The [data cleaning refresher](refresher/) uses a much messier dataset, and covers nearly every cleaning command I use in my own research.
 
 **Next:** [03 Tables and figures](../03-tables-and-figures/)

@@ -6,7 +6,7 @@ I did my undergrad research in Excel and Word, and I wrote my master's thesis in
 
 ## Where to start
 
-The folders follow the order of a research project, so you don't need to know any of the software names yet. If you've only used Excel, start at 00. If you already have a project, go to the step that is giving you trouble. If you used to know Stata and need to get back into it, try the [data cleaning refresher](02-clean-data/refresher/).
+The folders follow the order of a research project, so you don't need to know any of the software names yet. If you've only used Excel, start at 00. If you already have a project, go to the step that is giving you trouble. If you used to know Stata or R and need to get back into it, try the [data cleaning refresher](02-clean-data/refresher/).
 
 | Step | What you'll learn | Tools |
 |---|---|---|
@@ -34,7 +34,6 @@ When you're ready to start your own paper, use my [project template](https://git
 
 ## Still to come
 
-- An R version of the data cleaning refresher
 - Using Zotero to collect citations
 
 ## License
