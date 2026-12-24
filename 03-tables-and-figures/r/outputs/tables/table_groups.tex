@@ -1,0 +1,35 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Domestic and foreign cars},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={3,6-7}{solid, black, 0.03em},
+hline{2}={2,5}{solid, black, 0.03em, l=-0.5},
+hline{2}={4}{solid, black, 0.03em, r=-0.5},
+hline{3}={1-7}{solid, black, 0.05em},
+hline{1}={1-7}{solid, black, 0.08em},
+hline{6}={1-7}{solid, black, 0.08em},
+cell{1}{1}={}{halign=c},
+cell{1}{2}={c=3}{halign=c},
+cell{1}{3}={}{halign=c},
+cell{1}{4}={}{halign=c},
+cell{1}{5}={c=3}{halign=c},
+cell{1}{6}={}{halign=c},
+cell{1}{7}={}{halign=c},
+cell{2-5}{1}={}{halign=l},
+cell{2-5}{2}={}{halign=r},
+cell{2-5}{3}={}{halign=r},
+cell{2-5}{4}={}{halign=r},
+cell{2-5}{5}={}{halign=r},
+cell{2-5}{6}={}{halign=r},
+cell{2-5}{7}={}{halign=r},
+}                     %% tabularray inner close
+& Domestic &  &  & Foreign &  &  \\
+& Mean & SD & N & Mean & SD & N \\
+Price (USD) & 6,072.4 & 3,097.1 & 52 & 6,384.7 & 2,621.9 & 22 \\
+Miles per gallon & 19.8 & 4.7 & 52 & 24.8 & 6.6 & 22 \\
+Weight (lbs.) & 3,317.1 & 695.4 & 52 & 2,315.9 & 433.0 & 22 \\
+\end{talltblr}
+\end{table}

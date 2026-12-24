@@ -12,7 +12,7 @@ The dataset is a made-up list of 100 people, with their age, city, salary, and e
   - **Stata** is common in economics. It isn't free, but many universities have it on campus computers or offer it to students, so ask your library or IT department first. There is also [student pricing](https://www.stata.com/order/new/edu/profplus/student-pricing/).
   - **R** is free, and it's used in many different fields.
 
-If you aren't sure which one to use, ask what your professor or coauthors use. If you don't have anyone to ask, start with R, since it's free. The R versions cover this page and step 02 so far. Step 03 is only in Stata.
+If you aren't sure which one to use, ask what your professor or coauthors use. If you don't have anyone to ask, start with R, since it's free. This page and steps 02 and 03 work with either one.
 
 ## Part 1: Find the mistakes in Excel
 
