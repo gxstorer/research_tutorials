@@ -1,0 +1,27 @@
+\begin{table}[htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{What explains the price of a car?}
+\begin{tabular}{l*{2}{c}}
+\toprule
+                    &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}\\
+                    &\multicolumn{1}{c}{Mileage only}&\multicolumn{1}{c}{With controls}\\
+\midrule
+Miles per gallon    &      -238.9\sym{***}&        21.9         \\
+                    &      (53.1)         &      (74.2)         \\
+\addlinespace
+Weight (lbs.)       &                     &         3.5\sym{***}\\
+                    &                     &       (0.6)         \\
+\addlinespace
+Foreign car         &                     &     3,673.1\sym{***}\\
+                    &                     &     (684.0)         \\
+\addlinespace
+Constant            &    11,253.1\sym{***}&    -5,853.7\sym{*}  \\
+                    &   (1,170.8)         &   (3,377.0)         \\
+\midrule
+Observations        &          74         &          74         \\
+\(R^{2}\)           &       0.220         &       0.500         \\
+\bottomrule
+\multicolumn{3}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{3}{l}{\footnotesize \sym{*} \(p<.10\), \sym{**} \(p<.05\), \sym{***} \(p<.01\)}\\
+\end{tabular}
+\end{table}

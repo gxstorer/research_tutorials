@@ -23,7 +23,12 @@ Pull into Overleaf  →   the paper updates
 | `code/replace_me_display_only.do` | Shows the same results in Stata without saving them |
 | `references/bibliography.bib` | The sources |
 
-To run `replace_me.do`, replace the `X` in `cd "X"` with the full path to the `paper_template` folder on your computer. It uses the same packages as [step 03](../03-tables-and-figures/).
+To run `replace_me.do`, replace the `X` in `cd "X"` with the full path to the `paper_template` folder on your computer. It uses two packages, which you only need to install once:
+
+```stata
+ssc install estout
+ssc install schemepack
+```
 
 ## Connect Overleaf to GitHub
 
