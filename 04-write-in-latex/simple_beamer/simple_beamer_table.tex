@@ -1,12 +1,14 @@
-\documentclass{beamer}
+% A slide with a table that is typed into the same file.
+
+\documentclass{beamer} % This makes slides instead of a paper.
 
 \begin{document}
 
-    \begin{frame}
+    \begin{frame} % Each frame is one slide.
 
-\begin{tabular}{l*{1}{cc}}
-    \hline
-            &        Mean&          SD\\
+\begin{tabular}{l*{1}{cc}} % The columns: l is left-aligned, and each c is centered. *{1}{cc} means to repeat "cc" 1 time.
+    \hline % A horizontal line across the table.
+            &        Mean&          SD\\ % The & starts a new column, and \\ ends the row. The first cell is empty.
     \hline
     Domestic    &      6072.4&      3097.1\\
 

@@ -1,8 +1,11 @@
-\documentclass{beamer}
+% A slide with text and a figure that has a title.
+% You also need figure1.pdf, which is in the simple_figure folder.
+
+\documentclass{beamer} % This makes slides instead of a paper.
 
 \begin{document}
 
-    \begin{frame}
+    \begin{frame} % Each frame is one slide.
     TEST 
 
     1...
@@ -11,9 +14,9 @@
 
     3...
         \begin{figure}
-            \centering
-            \caption{Foreign vs. Domestic}
-            \includegraphics[width=0.75\linewidth]{../simple_figure/figure1.pdf}
+            \centering % Centers the figure on the slide.
+            \caption{Foreign vs. Domestic} % The title. Move this below \includegraphics to put it under the figure.
+            \includegraphics[width=0.75\linewidth]{../simple_figure/figure1.pdf} % Makes it 75% as wide as the text. The ".." means "go up one folder".
         \end{figure}
     
     \end{frame}

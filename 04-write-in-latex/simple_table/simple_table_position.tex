@@ -1,17 +1,19 @@
-\documentclass{article}
+% The same as simple_table_paragraph.tex, but the table goes to the bottom of the page.
 
-\usepackage{blindtext}
+\documentclass{article} % The type of document. Use "article" for a paper and "beamer" for slides.
+
+\usepackage{blindtext} % Only for examples. It lets you fill space with fake text.
 
 \begin{document}
 
-        \blindtext
+        \blindtext % Fake text. Replace it with your own.
 
-    \begin{table}[b]\centering
-            \caption{Car prices}
-        \begin{tabular}{l*{1}{cc}}
-            \hline
-            &\multicolumn{2}{c}{}     \\
-            &        Mean&          SD\\
+    \begin{table}[b]\centering % b is for bottom. Use t for the top of the page.
+            \caption{Car prices} % The title. LaTeX adds "Table 1" for you.
+        \begin{tabular}{l*{1}{cc}} % The columns: l is left-aligned, and each c is centered. *{1}{cc} means to repeat "cc" 1 time.
+            \hline % A horizontal line across the table.
+            &\multicolumn{2}{c}{}     \\ % One cell that covers 2 columns. It's empty, so type a heading in the last { } to use it.
+            &        Mean&          SD\\ % The & starts a new column, and \\ ends the row. The first cell is empty.
             \hline
             Domestic    &      6072.4&      3097.1\\
 

@@ -1,16 +1,18 @@
-\documentclass{article}
+% A table between two paragraphs, where you suggest the place and LaTeX decides.
 
-\usepackage{blindtext}
+\documentclass{article} % The type of document. Use "article" for a paper and "beamer" for slides.
+
+\usepackage{blindtext} % Only for examples. It lets you fill space with fake text.
 
 \begin{document}
 
-\blindtext
+\blindtext % Fake text. Replace it with your own.
 
-    \begin{table}[htbp]\centering
-            \caption{Car prices}
-        \begin{tabular}{l*{1}{cc}}
-            \hline
-            &        Mean&          SD\\
+    \begin{table}[htbp]\centering % Places it can go: here (h), top (t), bottom (b), or on its own page (p).
+            \caption{Car prices} % The title. LaTeX adds "Table 1" for you.
+        \begin{tabular}{l*{1}{cc}} % The columns: l is left-aligned, and each c is centered. *{1}{cc} means to repeat "cc" 1 time.
+            \hline % A horizontal line across the table.
+            &        Mean&          SD\\ % The & starts a new column, and \\ ends the row. The first cell is empty.
             \hline
             Domestic    &      6072.4&      3097.1\\
 

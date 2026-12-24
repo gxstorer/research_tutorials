@@ -1,8 +1,11 @@
-\documentclass{beamer}
+% The same slide as simple_beamer_figure.tex, but without a title on the figure.
+% You also need figure1.pdf, which is in the simple_figure folder.
+
+\documentclass{beamer} % This makes slides instead of a paper.
 
 \begin{document}
 
-    \begin{frame}
+    \begin{frame} % Each frame is one slide.
     TEST 
 
     1...
@@ -10,9 +13,9 @@
     2...
 
     3...
-        \begin{figure}
+        \begin{figure} % There is no \caption here, so the figure has no title.
             \centering
-            \includegraphics[width=0.75\linewidth]{../simple_figure/figure1.pdf}
+            \includegraphics[width=0.75\linewidth]{../simple_figure/figure1.pdf} % Makes it 75% as wide as the text. The ".." means "go up one folder".
         \end{figure}
     
     \end{frame}

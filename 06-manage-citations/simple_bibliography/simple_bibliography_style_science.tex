@@ -1,19 +1,22 @@
-\documentclass{article}
+% The same as simple_bibliography_bib.tex, but in the style of the journal Science.
+% You also need references.bib, which is in the same folder.
 
-\usepackage[style=science]{biblatex}
-    \addbibresource{references.bib}
+\documentclass{article} % The type of document. Use "article" for a paper and "beamer" for slides.
 
-\usepackage{blindtext}
+\usepackage[style=science]{biblatex} % The style. Other journals have their own, such as "nature".
+    \addbibresource{references.bib} % The file that has all of your sources.
+
+\usepackage{blindtext} % Only for examples. It lets you fill space with fake text.
 
 \begin{document}
 
-    \blindtext
-    \parencite{storer2023sweet} 
+    \blindtext % Fake text. Replace it with your own.
+    \parencite{storer2023sweet} % Cites a source. The name in { } is the one that references.bib uses for it.
     \parencite{wydick1999can} 
     \parencite{bacon2005confronting}
 
 \bigskip
 
-\printbibliography
+\printbibliography % Makes the list. It only includes the sources that you cited.
 
 \end{document}

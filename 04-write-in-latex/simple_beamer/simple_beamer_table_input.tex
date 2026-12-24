@@ -1,12 +1,18 @@
-\documentclass{beamer}
+% The same table again, but it is saved in its own file, table1.tex.
+% This is how to use tables that were made in Stata or R. When the table file changes,
+% the slide changes too. Keep table1.tex in the same folder as this file.
+% If your table file already has \begin{table} in it, like the ones from step 03, only use
+% the \input line, and delete \begin{table}, \centering, and \end{table} here.
+
+\documentclass{beamer} % This makes slides instead of a paper.
 
 \begin{document}
 
-    \begin{frame}
+    \begin{frame} % Each frame is one slide.
 
 \begin{table}
-    \centering
-    \input{table1}
+    \centering % Centers the table on the slide.
+    \input{table1} % Adds everything in table1.tex here. You can leave off the .tex.
 \end{table}
     \end{frame}
 

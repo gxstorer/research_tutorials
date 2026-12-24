@@ -1,12 +1,14 @@
-\documentclass{article}
+% The smallest possible table. It has no title or number, and it stays where you type it.
+
+\documentclass{article} % The type of document. Use "article" for a paper and "beamer" for slides.
 
 \begin{document}
 
-\begin{tabular}{l*{1}{cc}}
+\begin{tabular}{l*{1}{cc}} % The columns: l is left-aligned, and each c is centered. *{1}{cc} means to repeat "cc" 1 time.
+    \hline % A horizontal line across the table.
+            &        Mean&          SD\\ % The & starts a new column, and \\ ends the row. The first cell is empty.
     \hline
-            &        Mean&          SD\\
-    \hline
-    Domestic    &      6072.4&      3097.1\\
+    Domestic    &      6072.4&      3097.1\\ % The extra spaces are only there to make this easier to read. LaTeX ignores them.
 
     Foreign     &      6384.7&      2621.9\\
     \hline
