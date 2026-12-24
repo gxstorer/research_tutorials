@@ -68,18 +68,16 @@ Your Overleaf project now has all of the template files, and you can compile the
 
 Now you can make changes in either the analysis or the paper, and they will sync to the other side. To see how it works, start with the analysis.
 
-In your project folder, go to `data/code` and open `template_demo.do`.
-
-[![The data/code folder with template_demo.do selected](images/project_template_13.png)](images/project_template_13.png)
+In your project folder, go to `data/code` and open `00_master.do`. This file runs the others in order.
 
 Before you run it:
 
-1. Install the packages listed at the top of the do-file.
-2. Find the line `cd "X"`, and replace the `X` with the full path to your project folder.
+1. Type `display c(username)` in Stata to see your username.
+2. Under **Project Folder**, replace `username1` with your username, and `X` with the full path to your project folder.
 
-Then run the do-file. It will create a few tables and graphs, and save them in `project/tables` and `project/figures`.
+Then run the do-file. If you're missing any packages, it stops and tells you what to install. Otherwise, it will create a few tables and graphs, and save them in `project/tables` and `project/figures`.
 
-[![A graph created by the demo do-file in Stata](images/project_template_15.png)](images/project_template_15.png)
+[![A graph created by the example do-file in Stata](images/project_template_15.png)](images/project_template_15.png)
 
 Go back to GitHub Desktop, then commit and push the new tables and figures.
 
@@ -97,7 +95,7 @@ The template already adds these to the paper in `project/sections/5_results.tex`
 
 ## 6. Change a result
 
-One of the most useful parts of this setup is that changing a result doesn't disrupt your paper. For instance, what if you decide to use `gear_ratio` as a control variable instead of `length`? Replace it in the do-file, run it, and then push the changes.
+One of the most useful parts of this setup is that changing a result doesn't disrupt your paper. For instance, what if you decide to use `gear_ratio` as a control variable instead of `length`? Replace it in `02_analysis.do`, run `00_master.do` again, and then push the changes.
 
 [![The regression before the change](images/project_template_21.png)](images/project_template_21.png)
 
