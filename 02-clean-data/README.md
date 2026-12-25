@@ -81,6 +81,10 @@ A merge can go wrong without giving you an error, so check it every time:
 
 Open `merge_demo.do` or `merge_demo.R`, replace the `X` near the top with the full path to the `merge` folder, and run it one step at a time.
 
+## Make it easy to read
+
+Once your script works, you can make it easier for other people to follow. [How I lay out a do-file](how-i-lay-out-a-do-file.md) shows the same code before and after, and explains why I write mine the way I do. It also has a small script that lines up your comments for you.
+
 ## When you want a harder one
 
 The [data cleaning refresher](refresher/) uses a much messier dataset, and covers nearly every cleaning command I use in my own research.
