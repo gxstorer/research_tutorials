@@ -12,6 +12,8 @@ You can do this step in Stata or R. Both versions use the same data and end with
 | `data_cleaning_template.do` | `data_cleaning_template.R` | A shorter version of the same commands to copy into your own project |
 | `practice_answer_key.do` | `practice_answer_key.R` | One way to clean the practice dataset. Try it yourself before you look |
 
+The [`merge`](merge/) folder has a short example of how to [combine two datasets](#combine-two-datasets), in both programs.
+
 The data is in the `stata` folder. R can open Stata files, so there is only one copy:
 
 | Data | What it is |
@@ -43,11 +45,11 @@ At the end, you will have a new file called `auto_clean.dta` in Stata, or `auto_
 
 The commands change with every dataset, but the steps are usually the same:
 
-1. **Look** at the data before you change anything.
+1. **Look** at the data before you change anything. Find out [what one row is](../01-organize-a-project/#know-what-one-row-is), and which column identifies it.
 2. **Remove** rows that don't belong, such as duplicates and test entries.
 3. **Fix** the errors that you can check against the source. If you can't check, make the value missing.
 4. **Convert** numbers that are stored as text.
-5. **Check** that the result is what you expect.
+5. **Check** that the result is what you expect, and that no ID appears twice.
 6. **Save** it as a new file, and never write over the original.
 
 ## Try it yourself
@@ -61,6 +63,23 @@ The commands change with every dataset, but the steps are usually the same:
 - One person's age doesn't match their birthdate.
 
 Write your own script that finds each one and fixes what can be fixed. Then compare it with the answer key.
+
+## Combine two datasets
+
+Your data often comes in more than one file. In the [`merge`](merge/) folder there are two:
+
+- `households.csv` has 8 households, with the village each one lives in. One row is a household.
+- `villages.csv` has 4 villages, and how far each one is from the nearest town. One row is a village.
+
+To find out how far each household is from town, you match them by the column they share, `village_id`. This is called a **merge** in Stata, and a **join** in R. It's similar to VLOOKUP in Excel.
+
+A merge can go wrong without giving you an error, so check it every time:
+
+1. **Before:** Is the ID unique in the file that you're adding? If a village was listed twice, you wouldn't know which distance is right.
+2. **After:** Which rows didn't match, and why? In this example, one household has a village that doesn't exist, and one village has no households.
+3. **At the end:** Do you have the number of rows you expected? There were 8 households at the start, so there should be 8 at the end.
+
+Open `merge_demo.do` or `merge_demo.R`, replace the `X` near the top with the full path to the `merge` folder, and run it one step at a time.
 
 ## When you want a harder one
 

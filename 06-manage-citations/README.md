@@ -20,4 +20,4 @@ If you use Overleaf, upload `references.bib` to the same project.
 
 In Google Scholar, find the article, click **Cite**, and then click **BibTeX**. Copy that text into your `.bib` file. Always check it against the article, since the automatic version sometimes has mistakes.
 
-**Back to:** [all tutorials](../README.md)
+**Next:** [Checklist: before you share your work](../checklist.md)

@@ -11,12 +11,14 @@ The folders follow the order of a research project, so you don't need to know an
 | Step | What you'll learn | Tools |
 |---|---|---|
 | [00 Start here](00-start-here/) | How to go from fixing a spreadsheet by hand to running your first script | Excel, Stata or R |
-| [01 Organize a project](01-organize-a-project/) | How to set up folders so you never lose track of a file | None |
-| [02 Clean data](02-clean-data/) | How to find and fix mistakes in a dataset, with a record of every change | Stata or R |
+| [01 Organize a project](01-organize-a-project/) | How to set up folders, and keep your data safe and private | None |
+| [02 Clean data](02-clean-data/) | How to find and fix mistakes in a dataset, and combine two datasets, with a record of every change | Stata or R |
 | [03 Tables and figures](03-tables-and-figures/) | How to make tables and graphs that update when your data changes | Stata or R, Word or LaTeX |
 | [04 Write in LaTeX](04-write-in-latex/) | How to write a paper without fighting the formatting | LaTeX |
 | [05 Git and Overleaf](05-git-and-overleaf/) | How to connect your code to your paper and work with coauthors | GitHub, Overleaf |
 | [06 Manage citations](06-manage-citations/) | How to build a bibliography automatically | LaTeX, BibTeX |
+
+When you finish a project, go through the [checklist](checklist.md) before you share it.
 
 For the short version of how these steps fit together, read [Start a research project](https://grantxstorer.com/start-research/) on my website.
 

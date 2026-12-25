@@ -80,7 +80,9 @@ clear
 
 	duplicates list 															// If left unspecified, will look through all variables for any duplicates.
 	duplicates list price 														// This will look specifically at the price variable.
-	duplicates drop														// Drops observations that are exact copies across all variables. (To drop by one variable instead: duplicates drop price, force)
+	duplicates drop														// Drops observations that are exact copies across all variables.
+																				// You may see "duplicates drop mpg, force" online. That keeps only one car for each value of mpg, even though they're different cars. Here it would delete 53 of the 75 rows.
+																				// If two rows have the same ID but aren't exact copies, list them, find out which one is right, and write down why you kept it.
 
 
 ********************************************************************************

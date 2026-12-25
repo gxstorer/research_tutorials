@@ -69,7 +69,8 @@ clear
 
 	duplicates list 															// If left unspecified, will look through all variables for any duplicates.
 	duplicates list price 														// This will look specifically at the price variable.
-	duplicates drop														// Drops observations that are exact copies across all variables. (To drop by one variable instead: duplicates drop price, force)
+	duplicates drop														// Drops observations that are exact copies across all variables.
+																				// Be careful with "duplicates drop VARIABLE, force", since it also deletes rows that are different. List them first, and write down why you kept the one you did.
 
 
 ********************************************************************************
